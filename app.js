@@ -163,42 +163,36 @@ async function loadHomework(s){
   return HW[s];
 }
 
-// ---------- PIN ----------
-async function sha256(t){ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''); }
-let unlockedUntil=0;
-function parentUnlocked(){ return Date.now()<unlockedUntil; }
-function askPin(title){
+// ---------- Parent sign-off ----------
+// A simple pop-up: the parent taps who they are and signs with a finger. Returns 'Dad', 'Mom' or null.
+function askSign(title){
   return new Promise(res=>{
-    if(parentUnlocked()) return res(true);
-    const st=S.progress.settings||{};
-    if(!st.pinHash){ toast('A parent needs to set a PIN first (Parent tab).'); return res(false); }
-    let v='';
-    const m=document.getElementById('modal');
-    const draw=(msg)=>{
-      m.innerHTML=`<div class="modal"><div class="box"><h2 style="margin:0">${title||'Parent PIN'}</h2>
-      <div class="muted small">${msg||'Enter the 4-digit parent PIN.'}</div>
-      <div class="pindots">${[0,1,2,3].map(i=>`<span class="${i<v.length?'f':''}"></span>`).join('')}</div>
-      <div class="pinpad">${[1,2,3,4,5,6,7,8,9].map(n=>`<button data-k="${n}">${n}</button>`).join('')}<button data-k="x" class="secondary">Cancel</button><button data-k="0">0</button><button data-k="b">⌫</button></div></div></div>`;
-      m.querySelectorAll('[data-k]').forEach(b=>b.onclick=async()=>{
-        const k=b.dataset.k;
-        if(k==='x'){ m.innerHTML=''; return res(false); }
-        if(k==='b'){ v=v.slice(0,-1); return draw(); }
-        if(v.length<4) v+=k; draw();
-        if(v.length===4){
-          const h=await sha256(st.pinSalt+':'+v);
-          if(h===st.pinHash){ unlockedUntil=Date.now()+10*60*1000; m.innerHTML=''; res(true); }
-          else { v=''; draw('Wrong PIN. Try again.'); }
-        }
-      });
-    };
-    draw();
+    const m=document.getElementById('modal'); let who=S.lastSigner||'', strokes=0;
+    m.innerHTML=`<div class="modal"><div class="box"><h2 style="margin:0">${esc(title||'Parent sign-off')}</h2>
+      <div class="muted small" style="margin:4px 0 10px">Parent: tap your name and sign below.</div>
+      <div class="row"><button class="secondary" data-who="Dad" style="flex:1">Dada</button><button class="secondary" data-who="Mom" style="flex:1">Mom</button></div>
+      <canvas id="sig" style="width:100%;height:150px;border:2px dashed var(--line);border-radius:14px;margin-top:12px;touch-action:none;background:#fff"></canvas>
+      <div class="row" style="margin-top:12px"><button class="ghost" id="sx">Cancel</button><button class="ghost" id="sc">Clear</button><button id="so" style="flex:1" disabled>Sign</button></div></div></div>`;
+    const ok=m.querySelector('#so'), cv=m.querySelector('#sig');
+    const upd=()=>{ ok.disabled=!(who&&strokes>0); m.querySelectorAll('[data-who]').forEach(b=>b.className=b.dataset.who===who?'':'secondary'); };
+    m.querySelectorAll('[data-who]').forEach(b=>b.onclick=()=>{ who=b.dataset.who; upd(); });
+    const r=cv.getBoundingClientRect(); cv.width=r.width*2; cv.height=r.height*2;
+    const c=cv.getContext('2d'); c.lineWidth=5; c.lineCap='round'; c.strokeStyle='#1d2433';
+    let drawing=false; const pt=e=>{ const b=cv.getBoundingClientRect(); return [(e.clientX-b.left)*2,(e.clientY-b.top)*2]; };
+    cv.onpointerdown=e=>{ drawing=true; cv.setPointerCapture(e.pointerId); const [x,y]=pt(e); c.beginPath(); c.moveTo(x,y); };
+    cv.onpointermove=e=>{ if(!drawing) return; const [x,y]=pt(e); c.lineTo(x,y); c.stroke(); };
+    cv.onpointerup=()=>{ if(drawing){ drawing=false; strokes++; upd(); } };
+    m.querySelector('#sc').onclick=()=>{ c.clearRect(0,0,cv.width,cv.height); strokes=0; upd(); };
+    m.querySelector('#sx').onclick=()=>{ m.innerHTML=''; res(null); };
+    ok.onclick=()=>{ S.lastSigner=who; persist(); m.innerHTML=''; res(who); };
+    upd();
   });
 }
 function toast(t){ const d=document.createElement('div'); d.className='toast'; d.textContent=t; document.body.appendChild(d); setTimeout(()=>d.remove(),2600); }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
 // ---------- Views ----------
-const TABS=[['home','🏠','Today'],['workout','🏃','Workout'],['homework','📚','Homework'],['chores','🧹','Jobs'],['money','💰','Money'],['parent','🔒','Parent']];
+const TABS=[['home','🏠','Today'],['workout','🏃','Workout'],['homework','📚','Homework'],['chores','🧹','Jobs'],['money','💰','Money'],['parent','✍️','Parent']];
 let tab='home';
 function nav(){
   document.getElementById('nav').innerHTML=TABS.map(([id,i,l])=>`<button data-t="${id}" class="${tab===id?'on':''}"><span class="i">${i}</span>${l}</button>`).join('');
@@ -256,7 +250,7 @@ function viewWorkout(v){
   const allDone=EXERCISES.every(e=>(w.reps[e.id]||0)>=e.target);
   v.innerHTML=`
   <div class="card"><h2>Today's workout</h2>
-    <div class="muted small">Do all 4. Then a parent checks it: done right = 20¢, not quite = 10¢. Skipping costs 5¢, but 2 skipped days a week are free.</div>
+    <div class="muted small">Do all 4. Then a parent checks it and signs: done right = 20¢, not quite = 10¢. Skipping costs 5¢, but 2 skipped days a week are free.</div>
     ${EXERCISES.map(e=>{
       const n=Math.min(w.reps[e.id]||0,e.target); const done=n>=e.target;
       return `<div class="ex ${done?'done':''}"><div class="e">${e.emoji}</div>
@@ -281,7 +275,7 @@ function viewWorkout(v){
       if(plankLeft<=0){ clearInterval(plankTimer); plankTimer=null; w.reps.pl=60; touch(); toast('Plank done! 💪'); render(); } },1000);
   };
   const f=v.querySelector('#finish'); if(f) f.onclick=()=>{ w.status='done'; w.doneAt=Date.now(); touch(); toast('Nice work! Ask a parent to check it.'); render(); };
-  v.querySelectorAll('[data-rate]').forEach(b=>b.onclick=async()=>{ if(!(await askPin('Rate the workout'))) return; w.status=b.dataset.rate; w.ratedAt=Date.now(); touch(); render(); });
+  v.querySelectorAll('[data-rate]').forEach(b=>b.onclick=async()=>{ const by=await askSign(b.dataset.rate==='right'?'Workout done right (20¢)':'Workout not quite (10¢)'); if(!by) return; w.status=b.dataset.rate; w.ratedBy=by; w.ratedAt=Date.now(); touch(); render(); });
 }
 function fmtT(s){ s=Math.max(0,s); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); }
 
@@ -349,14 +343,14 @@ function viewChores(v){
     ${list.map(x=>`<div class="chore"><div class="nm">${esc(x.name)}</div><button class="check ${d.chores.daily[x.id]?'on':''}" data-daily="${x.id}">✓</button></div>`).join('')}
   </div>
   ${pend.length?`<div class="card"><h2>Waiting for a parent OK</h2>${pend.map((p,i)=>`<div class="chore"><div class="nm">${esc(p.name)} · ${money(p.cents)}</div><button class="green" data-ok="${p.uid}">OK</button><button class="ghost" data-no="${p.uid}">Not OK</button></div>`).join('')}</div>`:''}
-  <div class="card"><h2>Jobs that earn money</h2><div class="muted small">Tap "I did it", then a parent says OK with the PIN.</div>
+  <div class="card"><h2>Jobs that earn money</h2><div class="muted small">Tap "I did it", then a parent signs to say OK.</div>
     ${PAID.filter(p=>!p.extra).map(paidRow).join('')}
     <h3>More ways to earn</h3>
     ${PAID.filter(p=>p.extra).map(paidRow).join('')}
   </div>`;
   v.querySelectorAll('[data-daily]').forEach(b=>b.onclick=()=>{ const k=b.dataset.daily; d.chores.daily[k]=!d.chores.daily[k]; touch(); render(); });
   v.querySelectorAll('[data-did]').forEach(b=>b.onclick=()=>{ const p=PAID.find(x=>x.id===b.dataset.did); d.paid.push({uid:Date.now().toString(36)+Math.random().toString(36).slice(2,6), taskId:p.id, name:p.name, cents:p.cents, status:'pending', at:Date.now()}); touch(); toast('Ask a parent to OK it!'); render(); });
-  v.querySelectorAll('[data-ok],[data-no]').forEach(b=>b.onclick=async()=>{ if(!(await askPin('Approve a job'))) return; const uid=b.dataset.ok||b.dataset.no; const p=d.paid.find(x=>x.uid===uid); if(p){ p.status=b.dataset.ok?'ok':'no'; p.ratedAt=Date.now(); } touch(); render(); });
+  v.querySelectorAll('[data-ok],[data-no]').forEach(b=>b.onclick=async()=>{ const uid=b.dataset.ok||b.dataset.no; const p=d.paid.find(x=>x.uid===uid); const by=await askSign((b.dataset.ok?'OK: ':'Not OK: ')+(p?p.name:'job')); if(!by) return; if(p){ p.status=b.dataset.ok?'ok':'no'; p.ratedBy=by; p.ratedAt=Date.now(); } touch(); render(); });
 }
 
 // Money
@@ -385,41 +379,27 @@ function viewMoney(v){
 
 // Parent
 async function viewParent(v){
-  const st=S.progress.settings||{};
-  if(!st.pinHash || !S.token){
+  if(!S.token){
     v.innerHTML=`<div class="card"><h2>Parent setup</h2>
-      <p class="muted small">One-time setup on this iPad. The GitHub key lets the page save Jahan's progress to the private repo <b>${OWNER}/${DATA_REPO}</b> and load the daily homework.</p>
+      <p class="muted small">One-time setup on this iPad. The GitHub key lets the page save Jahan's progress to the private repo <b>${OWNER}/${DATA_REPO}</b>, load the daily homework and send the reports.</p>
       <label>GitHub key (fine-grained token)</label>
-      <input type="password" id="tok" autocomplete="off" value="${S.token?'••••••••':''}" placeholder="github_pat_…">
-      <label style="display:block;margin-top:12px">${st.pinHash?'Parent PIN (already set; enter it to confirm)':'Choose a 4-digit parent PIN'}</label>
-      <input type="tel" id="pin" inputmode="numeric" maxlength="4" placeholder="••••">
+      <input type="password" id="tok" autocomplete="off" placeholder="github_pat_…">
       <button style="margin-top:14px;width:100%" id="save">Save</button>
       <p class="small muted" id="msg"></p></div>`;
     v.querySelector('#save').onclick=async()=>{
-      const msg=v.querySelector('#msg'); const tok=v.querySelector('#tok').value.trim(); const pin=v.querySelector('#pin').value.trim();
-      if(!/^\d{4}$/.test(pin)){ msg.textContent='The PIN must be 4 digits.'; return; }
-      if(tok && !tok.startsWith('••')) S.token=tok;
-      if(!S.token){ msg.textContent='Paste the GitHub key.'; return; }
-      msg.textContent='Checking…';
-      const ok=await pull();
-      if(!ok){ msg.textContent='That key did not work. Check it can read and write the private repo.'; return; }
-      const cur=S.progress.settings||{};
-      if(cur.pinHash){ const h=await sha256(cur.pinSalt+':'+pin); if(h!==cur.pinHash){ msg.textContent='That is not the PIN already set for Jahan.'; return; } }
-      else { const salt=Math.random().toString(36).slice(2); S.progress.settings={pinSalt:salt,pinHash:await sha256(salt+':'+pin),pinAt:Date.now()}; }
-      unlockedUntil=Date.now()+10*60*1000; S.dirty=true; persist(); await push(); toast('Setup saved ✓'); render();
+      const msg=v.querySelector('#msg'); const tok=v.querySelector('#tok').value.trim();
+      if(!tok){ msg.textContent='Paste the GitHub key.'; return; }
+      S.token=tok; msg.textContent='Checking…';
+      if(!(await pull())){ S.token=''; persist(); msg.textContent='That key did not work. Check it can read and write the private repo.'; return; }
+      S.dirty=true; persist(); await push(); toast('Setup saved ✓'); render();
     };
-    return;
-  }
-  if(!parentUnlocked()){
-    v.innerHTML=`<div class="card"><h2>Parent area</h2><p class="muted">Check workouts, OK jobs, read homework and mark weeks paid.</p><button id="unl" class="big">Enter PIN</button></div>`;
-    v.querySelector('#unl').onclick=async()=>{ if(await askPin()) render(); };
     return;
   }
   // recent days
   const days=[]; for(let i=0;i<7;i++){ const s=addDays(TODAY,-i); if(s>=START_DATE) days.push(s); }
   const weeks=allWeeks();
   v.innerHTML=`
-  <div class="card"><h2>Last 7 days</h2>
+  <div class="card"><h2>Parent: last 7 days</h2><div class="muted small">Every OK needs a parent signature.</div>
   ${days.map(s=>{ const d=S.progress.days[s]||{}; const w=d.workout||{}; const h=d.homework||{}; const pend=(d.paid||[]).filter(p=>p.status==='pending');
     return `<div class="q"><b>${nice(s)}</b>
       <div class="small" style="margin-top:4px">Workout: ${w.status==='right'?'done right (20¢)':w.status==='notquite'?'not quite (10¢)':w.status==='done'?'finished, needs your check':'not done'}
@@ -435,17 +415,13 @@ async function viewParent(v){
     </table></div>
   <div class="card"><h2>Settings</h2>
     <div class="small muted">Sync: ${esc(syncMsg||'')}${S.lastSync?' · last saved '+new Date(S.lastSync).toLocaleString('en-CA'):''}</div>
-    <div class="row" style="margin-top:10px"><button class="secondary" id="syncnow">Sync now</button><button class="secondary" id="chpin">Change PIN</button><button class="ghost" id="lock">Lock</button></div>
+    <div class="row" style="margin-top:10px"><button class="secondary" id="syncnow">Sync now</button><button class="ghost" id="forget">Remove GitHub key from this iPad</button></div>
   </div>`;
-  v.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{ const [s,r]=b.dataset.r.split('|'); const d=day(s); d.workout=d.workout||{reps:{}}; d.workout.status=r; d.workout.ratedAt=Date.now(); touch(s); render(); });
-  v.querySelectorAll('[data-ok],[data-no]').forEach(b=>b.onclick=()=>{ const [s,uid]=(b.dataset.ok||b.dataset.no).split('|'); const p=(day(s).paid||[]).find(x=>x.uid===uid); if(p){ p.status=b.dataset.ok?'ok':'no'; p.ratedAt=Date.now(); } touch(s); render(); });
-  v.querySelectorAll('[data-paid]').forEach(b=>b.onclick=()=>{ const ws=b.dataset.paid; const cur=S.progress.weeksPaid[ws]; S.progress.weeksPaid[ws]={paid:!(cur&&cur.paid), at:Date.now(), amount:weekSummary(ws).total}; S.dirty=true; persist(); scheduleSave(); render(); });
+  v.querySelectorAll('[data-r]').forEach(b=>b.onclick=async()=>{ const [s,r]=b.dataset.r.split('|'); const by=await askSign('Workout '+s); if(!by) return; const d=day(s); d.workout=d.workout||{reps:{}}; d.workout.status=r; d.workout.ratedBy=by; d.workout.ratedAt=Date.now(); touch(s); render(); });
+  v.querySelectorAll('[data-ok],[data-no]').forEach(b=>b.onclick=async()=>{ const [s,uid]=(b.dataset.ok||b.dataset.no).split('|'); const p=(day(s).paid||[]).find(x=>x.uid===uid); const by=await askSign((b.dataset.ok?'OK: ':'Not OK: ')+(p?p.name:'job')); if(!by) return; if(p){ p.status=b.dataset.ok?'ok':'no'; p.ratedBy=by; p.ratedAt=Date.now(); } touch(s); render(); });
+  v.querySelectorAll('[data-paid]').forEach(b=>b.onclick=async()=>{ const ws=b.dataset.paid; if(!(await askSign('Week paid'))) return; const cur=S.progress.weeksPaid[ws]; S.progress.weeksPaid[ws]={paid:!(cur&&cur.paid), at:Date.now(), amount:weekSummary(ws).total}; S.dirty=true; persist(); scheduleSave(); render(); });
   v.querySelector('#syncnow').onclick=async()=>{ await pull(); await push(); render(); };
-  v.querySelector('#lock').onclick=()=>{ unlockedUntil=0; render(); };
-  v.querySelector('#chpin').onclick=()=>{
-    v.insertAdjacentHTML('beforeend',`<div class="card" id="pinbox"><label>New 4-digit PIN</label><input type="tel" id="np" maxlength="4" inputmode="numeric"><button style="margin-top:10px" id="npsave">Save new PIN</button></div>`);
-    v.querySelector('#npsave').onclick=async()=>{ const p=v.querySelector('#np').value.trim(); if(!/^\d{4}$/.test(p)){ toast('4 digits please'); return; } const salt=Math.random().toString(36).slice(2); S.progress.settings={pinSalt:salt,pinHash:await sha256(salt+':'+p),pinAt:Date.now()}; S.dirty=true; persist(); scheduleSave(); toast('PIN changed'); render(); };
-  };
+  v.querySelector('#forget').onclick=async()=>{ if(!(await askSign('Remove the GitHub key'))) return; S.token=''; persist(); render(); };
 }
 
 // ---------- Start ----------

@@ -1,5 +1,5 @@
 // Keeps the app shell available offline. GitHub API calls are never cached.
-const C='jahan-day-v1';
+const C='jahan-day-v2';
 const SHELL=['./','index.html','app.js','manifest.webmanifest','homework-sample.json','icon-180.png','icon-192.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL)));self.skipWaiting();});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))));self.clients.claim();});

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jahan's Day</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Jahan's Day">
+<meta name="theme-color" content="#2f6fed">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{
+  --bg:#f4f6fb; --card:#fff; --ink:#1d2433; --muted:#6b7385; --line:#e3e7f0;
+  --blue:#2f6fed; --blue-soft:#e8f0ff; --green:#1f9d55; --green-soft:#e3f6eb;
+  --amber:#c98200; --amber-soft:#fff4d6; --red:#d64545; --red-soft:#fde8e8;
+  --purple:#7b4bd6; --purple-soft:#f0e9ff;
+  --r:18px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) calc(84px + env(safe-area-inset-bottom)) env(safe-area-inset-left)}
+header{padding:18px 20px 6px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+header h1{margin:0;font-size:26px}
+header .date{color:var(--muted);font-size:15px}
+.sync{font-size:13px;color:var(--muted);text-align:right}
+.sync.err{color:var(--red)}
+main{max-width:860px;margin:0 auto;padding:6px 16px 24px}
+.card{background:var(--card);border-radius:var(--r);padding:18px;margin:14px 0;box-shadow:0 1px 3px rgba(20,30,60,.06)}
+.card h2{margin:0 0 8px;font-size:21px}
+.card h3{margin:14px 0 6px;font-size:17px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600}
+.pill.green{background:var(--green-soft);color:var(--green)}
+.pill.amber{background:var(--amber-soft);color:var(--amber)}
+.pill.red{background:var(--red-soft);color:var(--red)}
+.pill.blue{background:var(--blue-soft);color:var(--blue)}
+.pill.purple{background:var(--purple-soft);color:var(--purple)}
+button{font:inherit;border:0;border-radius:14px;padding:12px 18px;background:var(--blue);color:#fff;font-weight:600;cursor:pointer;min-height:48px}
+button.secondary{background:var(--blue-soft);color:var(--blue)}
+button.green{background:var(--green)}
+button.amber{background:var(--amber)}
+button.red{background:var(--red)}
+button.ghost{background:transparent;color:var(--blue);padding:8px 10px;min-height:auto}
+button:disabled{opacity:.45}
+.big{font-size:20px;padding:16px 22px}
+.stat{background:var(--bg);border-radius:14px;padding:14px}
+.stat .n{font-size:28px;font-weight:800}
+.stat .l{color:var(--muted);font-size:14px}
+.money{font-variant-numeric:tabular-nums}
+/* nav */
+nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:10}
+nav button{background:none;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 8px;font-size:12px;font-weight:600;min-height:auto;border-radius:12px;flex:1}
+nav button .i{font-size:24px;line-height:1}
+nav button.on{color:var(--blue);background:var(--blue-soft)}
+/* exercises */
+.ex{display:flex;align-items:center;gap:14px;padding:14px;border:2px solid var(--line);border-radius:16px;margin:10px 0}
+.ex.done{border-color:var(--green);background:var(--green-soft)}
+.ex .e{font-size:34px}
+.ex .t{flex:1}
+.ex .t b{font-size:19px}
+.counter{font-size:22px;font-weight:800;min-width:84px;text-align:center}
+.timer{font-size:40px;font-weight:800;font-variant-numeric:tabular-nums}
+/* homework */
+.q{border:2px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}
+.q .qt{font-weight:600;margin-bottom:10px;white-space:pre-line}
+.choices{display:grid;gap:8px}
+.choice{background:var(--bg);color:var(--ink);text-align:left;font-weight:500;border:2px solid transparent}
+.choice.right{background:var(--green-soft);border-color:var(--green)}
+.choice.wrong{background:var(--red-soft);border-color:var(--red)}
+.explain{margin-top:8px;font-size:15px;padding:10px;border-radius:12px;background:var(--blue-soft)}
+.passage{background:#fffbea;border-radius:14px;padding:14px;margin:8px 0 4px;white-space:pre-line}
+textarea,input[type=text],input[type=password],input[type=tel]{width:100%;font:inherit;padding:12px;border:2px solid var(--line);border-radius:14px;background:#fff}
+textarea{min-height:130px}
+.progress{height:10px;background:var(--line);border-radius:999px;overflow:hidden}
+.progress>div{height:100%;background:var(--green);transition:width .3s}
+/* chores */
+.chore{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line)}
+.chore:last-child{border-bottom:0}
+.chore .nm{flex:1}
+.check{width:40px;height:40px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--green);font-size:24px;padding:0;min-height:auto;display:flex;align-items:center;justify-content:center}
+.check.on{background:var(--green);border-color:var(--green);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--muted);font-weight:600;font-size:13px}
+td.r,th.r{text-align:right}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(20,25,40,.45);display:flex;align-items:center;justify-content:center;z-index:50;padding:20px}
+.modal .box{background:#fff;border-radius:22px;padding:22px;max-width:420px;width:100%}
+.pinpad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.pinpad button{font-size:24px;background:var(--bg);color:var(--ink)}
+.pindots{display:flex;gap:12px;justify-content:center;margin:10px 0}
+.pindots span{width:16px;height:16px;border-radius:50%;border:2px solid var(--blue)}
+.pindots span.f{background:var(--blue)}
+.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;z-index:60;font-weight:600;max-width:90%}
+.hidden{display:none!important}
+.rules li{margin:4px 0}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="hello">Hi Jahan!</h1>
+    <div class="date" id="today"></div>
+  </div>
+  <div class="sync" id="sync"></div>
+</header>
+<main id="view"></main>
+<nav id="nav"></nav>
+<div id="modal"></div>
+<script src="app.js"></script>
+</body>
+</html>

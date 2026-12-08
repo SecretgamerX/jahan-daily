@@ -1,0 +1,188 @@
+{
+ "date": "sample",
+ "title": "Practice set",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "sample-q1",
+     "topic": "mult-facts",
+     "q": "7 × 8 = ?",
+     "choices": [
+      "56",
+      "54",
+      "48",
+      "63"
+     ],
+     "answer": 0,
+     "explain": "7 × 8 = 56. Trick: 5, 6, 7, 8 → 56 = 7 × 8."
+    },
+    {
+     "id": "sample-q2",
+     "topic": "place-value",
+     "q": "What is the value of the 4 in 34 607?",
+     "choices": [
+      "4 000",
+      "40",
+      "400",
+      "4"
+     ],
+     "answer": 0,
+     "explain": "34 607 has 3 ten-thousands and 4 thousands, so the 4 is worth 4 000."
+    },
+    {
+     "id": "sample-q3",
+     "topic": "rounding",
+     "q": "Round 2 683 to the nearest hundred.",
+     "choices": [
+      "3 000",
+      "2 700",
+      "2 680",
+      "2 600"
+     ],
+     "answer": 1,
+     "explain": "Look at the tens digit: 8 is 5 or more, so round up to 2 700."
+    },
+    {
+     "id": "sample-q4",
+     "topic": "word-problem",
+     "q": "Jahan has 3 boxes of 24 crayons. How many crayons does he have?",
+     "choices": [
+      "62",
+      "72",
+      "27",
+      "48"
+     ],
+     "answer": 1,
+     "explain": "3 × 24 = 3 × 20 + 3 × 4 = 60 + 12 = 72."
+    },
+    {
+     "id": "sample-q5",
+     "topic": "division",
+     "q": "45 ÷ 5 = ?",
+     "choices": [
+      "7",
+      "8",
+      "40",
+      "9"
+     ],
+     "answer": 3,
+     "explain": "5 × 9 = 45, so 45 ÷ 5 = 9."
+    },
+    {
+     "id": "sample-q6",
+     "topic": "perimeter",
+     "q": "A rectangle is 6 cm long and 3 cm wide. What is its perimeter?",
+     "choices": [
+      "12 cm",
+      "9 cm",
+      "24 cm",
+      "18 cm"
+     ],
+     "answer": 3,
+     "explain": "Perimeter = all 4 sides: 6 + 3 + 6 + 3 = 18 cm."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "Snow Day\n\nWhen Maya woke up, her window was white. Snow had fallen all night, and the school bus was not coming. Maya put on her boots, her thick coat and her red mittens. She and her little brother built a snow fort beside the driveway. Their hands got cold, so they went inside for hot chocolate. Then they ran right back out to finish the fort before dark.",
+   "questions": [
+    {
+     "id": "sample-q7",
+     "topic": "main-idea",
+     "q": "What is the story mostly about?",
+     "choices": [
+      "How to make hot chocolate",
+      "Maya and her brother build a snow fort on a snow day",
+      "Why school buses are yellow",
+      "Maya does not like winter"
+     ],
+     "answer": 1,
+     "explain": "Most of the sentences tell about the snow day and building the fort."
+    },
+    {
+     "id": "sample-q8",
+     "topic": "detail",
+     "q": "Why did Maya and her brother go inside?",
+     "choices": [
+      "The bus came",
+      "They finished the fort",
+      "It was dark",
+      "Their hands got cold"
+     ],
+     "answer": 3,
+     "explain": "The story says: 'Their hands got cold, so they went inside.'"
+    },
+    {
+     "id": "sample-q9",
+     "topic": "vocabulary",
+     "q": "In the story, a 'thick' coat is…",
+     "choices": [
+      "heavy and warm",
+      "too small",
+      "thin and light",
+      "wet"
+     ],
+     "answer": 0,
+     "explain": "A thick coat has a lot of material, so it keeps you warm."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "sample-q10",
+     "topic": "accord-verbe",
+     "q": "Choisis le bon verbe : « Les enfants ___ dans la cour. »",
+     "choices": [
+      "jouer",
+      "joue",
+      "joues",
+      "jouent"
+     ],
+     "answer": 3,
+     "explain": "« Les enfants » = ils, donc le verbe prend -ent : ils jouent."
+    },
+    {
+     "id": "sample-q11",
+     "topic": "classes-mots",
+     "q": "Quel mot est un nom ?",
+     "choices": [
+      "chanter",
+      "maison",
+      "rapide",
+      "très"
+     ],
+     "answer": 1,
+     "explain": "Un nom désigne une chose, une personne ou un animal : la maison."
+    },
+    {
+     "id": "sample-q12",
+     "topic": "etre",
+     "q": "« Nous ___ contents. »",
+     "choices": [
+      "sont",
+      "est",
+      "sommes",
+      "êtes"
+     ],
+     "answer": 2,
+     "explain": "Verbe être : je suis, tu es, il est, nous sommes, vous êtes, ils sont."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Write 3 or 4 sentences about your favourite thing to do in winter. Say why you like it.",
+  "tips": "Start each sentence with a capital letter and end it with a period.",
+  "minWords": 25
+ }
+}

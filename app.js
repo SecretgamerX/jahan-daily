@@ -4,8 +4,10 @@
 
 // ---------- Settings ----------
 const KID = 'Jahan';
-const OWNER = 'SecretgamerX';
-const DATA_REPO = 'jahan-daily-data';
+// Saved in Google Firebase (same project as Jahan's Arcade). The login name + password make a
+// private document key; only its fingerprint is stored here.
+const FIREBASE_PROJECT = 'star-catcher-891e9';
+const LOGIN_CHECK = 'c567f9b02e960636e37b65bfe9f2c24506eb59fa26ec72986e1032c5cbfe1a2d';
 const TZ = 'America/Toronto';
 const START_DATE = '2026-12-08';     // first day that counts
 const CUSTODY_ANCHOR = '2026-12-04'; // a Friday that starts a week with Dad
@@ -74,7 +76,7 @@ let S = load();
 function load(){ try{ return JSON.parse(localStorage.getItem(LS))||{}; }catch(e){ return {}; } }
 function persist(){ try{ localStorage.setItem(LS, JSON.stringify(S)); }catch(e){} }
 S.progress = S.progress || {version:1, days:{}, weeksPaid:{}, settings:{}};
-S.token = S.token || '';
+S.docId = S.docId || '';
 let TODAY = todayStr();
 function day(s){ s=s||TODAY; const P=S.progress.days; if(!P[s]) P[s]={}; return P[s]; }
 function touch(s){ day(s).updatedAt=Date.now(); S.dirty=true; persist(); scheduleSave(); }
@@ -95,17 +97,21 @@ function weekSummary(ws){
   }
   out.penalty = Math.max(0,out.misses-FREE_MISSES_PER_WEEK)*MISS_PENALTY;
   out.total = out.workout+out.homework+out.chores-out.penalty;
-  out.paid = !!(S.progress.weeksPaid[ws]&&S.progress.weeksPaid[ws].paid);
+  // Dada always pays the workout money (minus missed-workout penalties), at both homes.
+  // Homework and jobs are paid by the parent he is with that week.
+  out.workoutNet = out.workout-out.penalty;
+  out.dadPays = out.workoutNet + (out.owner==='Dad' ? out.homework+out.chores : 0);
+  out.momPays = out.owner==='Mom' ? out.homework+out.chores : 0;
+  const wp=S.progress.weeksPaid;
+  out.paidDad = !!(wp[ws+'|Dad']&&wp[ws+'|Dad'].paid);
+  out.paidMom = !!(wp[ws+'|Mom']&&wp[ws+'|Mom'].paid);
   return out;
 }
 function allWeeks(){ const res=[]; let ws=weekStart(TODAY); const first=weekStart(START_DATE); while(ws>=first){ res.push(weekSummary(ws)); ws=addDays(ws,-7);} return res; }
 
-// ---------- GitHub sync ----------
-const API=`https://api.github.com/repos/${OWNER}/${DATA_REPO}/contents/`;
-let sha=null, saveTimer=null, syncing=false, syncMsg='';
-function b64e(str){ const b=new TextEncoder().encode(str); let s=''; b.forEach(x=>s+=String.fromCharCode(x)); return btoa(s); }
-function b64d(b64){ const s=atob(b64.replace(/\n/g,'')); const b=new Uint8Array(s.length); for(let i=0;i<s.length;i++) b[i]=s.charCodeAt(i); return new TextDecoder().decode(b); }
-function gh(path,opt){ opt=opt||{}; opt.headers=Object.assign({'Authorization':'Bearer '+S.token,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},opt.headers||{}); return fetch(API+path,opt); }
+// ---------- Firebase sync ----------
+const DOCS=`https://firestore.googleapis.com/v1/projects/${FIREBASE_PROJECT}/databases/(default)/documents/jahanday/`;
+let remoteTime=null, saveTimer=null, syncing=false, syncMsg='';
 function setSync(msg,err){ syncMsg=msg; const el=document.getElementById('sync'); if(el){ el.textContent=msg; el.className='sync'+(err?' err':''); } }
 function merge(remote){
   const L=S.progress, R=remote||{};
@@ -113,35 +119,35 @@ function merge(remote){
   for(const [k,v] of Object.entries(L.days||{})){ if(!days[k] || (v.updatedAt||0)>(days[k].updatedAt||0)) days[k]=v; }
   const wp=Object.assign({},R.weeksPaid||{});
   for(const [k,v] of Object.entries(L.weeksPaid||{})){ if(!wp[k] || (v.at||0)>(wp[k].at||0)) wp[k]=v; }
-  const st=Object.assign({},R.settings||{});
-  if(L.settings && (L.settings.pinAt||0)>(st.pinAt||0)){ st.pinHash=L.settings.pinHash; st.pinSalt=L.settings.pinSalt; st.pinAt=L.settings.pinAt; }
-  S.progress={version:1, days, weeksPaid:wp, settings:st};
+  S.progress={version:1, days, weeksPaid:wp, settings:{}};
   persist();
 }
+async function getDoc(id){
+  const r=await fetch(DOCS+id,{cache:'no-store'});
+  if(r.status===404) return {exists:false};
+  if(!r.ok) throw new Error('Firebase '+r.status);
+  const j=await r.json(); return {exists:true, time:j.updateTime, data:JSON.parse(j.fields.data.stringValue)};
+}
 async function pull(){
-  if(!S.token){ setSync('Not syncing yet (parent setup needed)',true); return false; }
-  try{
-    const r=await gh('progress.json?ts='+Date.now(),{cache:'no-store'});
-    if(r.status===404){ sha=null; return true; }
-    if(!r.ok) throw new Error('GitHub '+r.status);
-    const j=await r.json(); sha=j.sha; merge(JSON.parse(b64d(j.content))); return true;
-  }catch(e){ setSync('Offline: saved on this iPad',true); return false; }
+  if(!S.docId) return false;
+  try{ const d=await getDoc(S.docId); if(d.exists){ remoteTime=d.time; merge(d.data); } else remoteTime=null; return true; }
+  catch(e){ setSync('Offline: saved on this device',true); return false; }
 }
 async function push(){
-  if(!S.token) return;
+  if(!S.docId) return;
   if(syncing){ scheduleSave(); return; }
   syncing=true; setSync('Saving…');
   try{
     for(let attempt=0;attempt<3;attempt++){
-      const body={message:`Progress ${TODAY}`, content:b64e(JSON.stringify(S.progress,null,1))};
-      if(sha) body.sha=sha;
-      const r=await gh('progress.json',{method:'PUT',body:JSON.stringify(body),headers:{'Content-Type':'application/json'}});
-      if(r.ok){ const j=await r.json(); sha=j.content.sha; S.lastSync=Date.now(); S.dirty=false; persist(); setSync('Saved ✓'); syncing=false; return; }
-      if(r.status===409||r.status===422){ await pull(); continue; }
-      throw new Error('GitHub '+r.status);
+      const body={fields:{data:{stringValue:JSON.stringify(S.progress)}, updatedAt:{stringValue:new Date().toISOString()}}};
+      const pre=remoteTime?'currentDocument.updateTime='+encodeURIComponent(remoteTime):'currentDocument.exists=false';
+      const r=await fetch(DOCS+S.docId+'?'+pre,{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+      if(r.ok){ const j=await r.json(); remoteTime=j.updateTime; S.lastSync=Date.now(); S.dirty=false; persist(); setSync('Saved ✓'); syncing=false; return; }
+      if(r.status===400||r.status===409||r.status===412){ await pull(); continue; }
+      throw new Error('Firebase '+r.status);
     }
     throw new Error('conflict');
-  }catch(e){ setSync('Offline: saved on this iPad',true); }
+  }catch(e){ setSync('Offline: saved on this device',true); }
   syncing=false;
 }
 function scheduleSave(){ clearTimeout(saveTimer); saveTimer=setTimeout(push,1500); }
@@ -150,13 +156,7 @@ function scheduleSave(){ clearTimeout(saveTimer); saveTimer=setTimeout(push,1500
 let HW={};
 async function loadHomework(s){
   if(HW[s]) return HW[s];
-  const cached=(S.hwCache||{})[s]; if(cached){ HW[s]=cached; }
-  if(S.token){
-    try{
-      const r=await gh('homework/'+s+'.json?ts='+Date.now(),{headers:{'Accept':'application/vnd.github.raw+json'},cache:'no-store'});
-      if(r.ok){ const j=await r.json(); HW[s]=j; S.hwCache=S.hwCache||{}; S.hwCache[s]=j; const keys=Object.keys(S.hwCache).sort(); while(keys.length>5) delete S.hwCache[keys.shift()]; persist(); }
-    }catch(e){}
-  }
+  try{ const r=await fetch('homework/'+s+'.json',{cache:'no-store'}); if(r.ok) HW[s]=await r.json(); }catch(e){}
   if(!HW[s]){
     try{ const r=await fetch('homework-sample.json',{cache:'no-store'}); if(r.ok){ const j=await r.json(); j.date=s; j.sample=true; HW[s]=j; } }catch(e){}
   }
@@ -188,6 +188,7 @@ function askSign(title){
     upd();
   });
 }
+async function sha256(t){ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''); }
 function toast(t){ const d=document.createElement('div'); d.className='toast'; d.textContent=t; document.body.appendChild(d); setTimeout(()=>d.remove(),2600); }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
@@ -202,8 +203,9 @@ function render(){
   const t=todayStr(); if(t!==TODAY){ TODAY=t; }
   document.getElementById('today').textContent=nice(TODAY);
   setSync(syncMsg);
-  nav();
   const v=document.getElementById('view');
+  if(!S.docId){ document.getElementById('nav').innerHTML=''; return viewLogin(v); }
+  nav();
   ({home:viewHome,workout:viewWorkout,homework:viewHomework,chores:viewChores,money:viewMoney,parent:viewParent})[tab](v);
 }
 
@@ -355,46 +357,32 @@ function viewChores(v){
 
 // Money
 function viewMoney(v){
-  const weeks=allWeeks();
-  const tot={Dad:0,Mom:0}; weeks.forEach(w=>tot[w.owner]+=w.total);
-  const cur=weeks[0];
+  const weeks=allWeeks(); const cur=weeks[0];
+  const paidTag=(paid,amt,isCur)=>amt<=0?'':paid?'<span class="pill green">paid</span>':isCur?'<span class="pill blue">this week</span>':'<span class="pill amber">to pay</span>';
   v.innerHTML=`
   <div class="card"><h2>This week · at ${cur.owner==='Dad'?"Dada's":"Mom's"}</h2>
     <div class="muted small">${nice(cur.ws,{weekday:'short'})} to ${nice(cur.we,{weekday:'short'})}</div>
     <table style="margin-top:8px">
-      <tr><td>🏃 Workouts</td><td class="r money">${money(cur.workout)}</td></tr>
-      <tr><td>📚 Homework</td><td class="r money">${money(cur.homework)}</td></tr>
-      <tr><td>🧹 Jobs</td><td class="r money">${money(cur.chores)}</td></tr>
+      <tr><td>🏃 Workouts <span class="muted small">(Dada pays)</span></td><td class="r money">${money(cur.workout)}</td></tr>
       <tr><td>Skipped workouts: ${cur.misses} (2 free)</td><td class="r money">${cur.penalty?'−'+money(cur.penalty):'0¢'}</td></tr>
+      <tr><td>📚 Homework <span class="muted small">(${cur.owner==='Dad'?'Dada':'Mom'} pays)</span></td><td class="r money">${money(cur.homework)}</td></tr>
+      <tr><td>🧹 Jobs <span class="muted small">(${cur.owner==='Dad'?'Dada':'Mom'} pays)</span></td><td class="r money">${money(cur.chores)}</td></tr>
       <tr><th>Total</th><th class="r money" style="font-size:20px;color:var(--ink)">${money(cur.total)}</th></tr>
+      <tr><td class="small">From Dada</td><td class="r money small">${money(cur.dadPays)}</td></tr>
+      <tr><td class="small">From Mom</td><td class="r money small">${money(cur.momPays)}</td></tr>
     </table>
   </div>
   <div class="card"><h2>All weeks</h2>
-    <table><tr><th>Week</th><th>Where</th><th class="r">Total</th><th>Paid?</th></tr>
-    ${weeks.map(w=>`<tr><td>${nice(w.ws,{weekday:undefined,month:'short'})}–${nice(w.we,{weekday:undefined,month:'short'})}</td><td>${w.owner==='Dad'?'Dada':'Mom'}</td><td class="r money">${money(w.total)}</td><td>${w.paid?'<span class="pill green">paid</span>':(w.ws===cur.ws?'<span class="pill blue">this week</span>':'<span class="pill amber">to pay</span>')}</td></tr>`).join('')}
+    <table><tr><th>Week</th><th>Where</th><th class="r">From Dada</th><th class="r">From Mom</th></tr>
+    ${weeks.map(w=>`<tr><td>${nice(w.ws,{weekday:undefined,month:'short'})}–${nice(w.we,{weekday:undefined,month:'short'})}</td><td>${w.owner==='Dad'?'Dada':'Mom'}</td>
+      <td class="r money">${money(w.dadPays)} ${paidTag(w.paidDad,w.dadPays,w.ws===cur.ws)}</td><td class="r money">${w.owner==='Mom'?money(w.momPays)+' '+paidTag(w.paidMom,w.momPays,w.ws===cur.ws):'–'}</td></tr>`).join('')}
     </table>
-    <p class="small muted">Earned at Dada's: <b>${money(tot.Dad)}</b> · at Mom's: <b>${money(tot.Mom)}</b></p>
+    <p class="small muted">Dada pays all workout money, at both homes. Homework and jobs are paid by the parent he's with that week.</p>
   </div>`;
 }
 
 // Parent
 async function viewParent(v){
-  if(!S.token){
-    v.innerHTML=`<div class="card"><h2>Parent setup</h2>
-      <p class="muted small">One-time setup on this iPad. The GitHub key lets the page save Jahan's progress to the private repo <b>${OWNER}/${DATA_REPO}</b>, load the daily homework and send the reports.</p>
-      <label>GitHub key (fine-grained token)</label>
-      <input type="password" id="tok" autocomplete="off" placeholder="github_pat_…">
-      <button style="margin-top:14px;width:100%" id="save">Save</button>
-      <p class="small muted" id="msg"></p></div>`;
-    v.querySelector('#save').onclick=async()=>{
-      const msg=v.querySelector('#msg'); const tok=v.querySelector('#tok').value.trim();
-      if(!tok){ msg.textContent='Paste the GitHub key.'; return; }
-      S.token=tok; msg.textContent='Checking…';
-      if(!(await pull())){ S.token=''; persist(); msg.textContent='That key did not work. Check it can read and write the private repo.'; return; }
-      S.dirty=true; persist(); await push(); toast('Setup saved ✓'); render();
-    };
-    return;
-  }
   // recent days
   const days=[]; for(let i=0;i<7;i++){ const s=addDays(TODAY,-i); if(s>=START_DATE) days.push(s); }
   const weeks=allWeeks();
@@ -410,24 +398,43 @@ async function viewParent(v){
     </div>`;}).join('')}
   </div>
   <div class="card"><h2>Weeks to pay</h2>
-    <table><tr><th>Week</th><th>Who pays</th><th class="r">Total</th><th></th></tr>
-    ${weeks.map(w=>`<tr><td>${nice(w.ws,{weekday:undefined,month:'short'})}–${nice(w.we,{weekday:undefined,month:'short'})}</td><td>${w.owner==='Dad'?'Dad':'Mom'}</td><td class="r money">${money(w.total)}</td><td><button class="${w.paid?'secondary':'green'}" data-paid="${w.ws}">${w.paid?'Paid ✓':'Mark paid'}</button></td></tr>`).join('')}
-    </table></div>
+    <table><tr><th>Week</th><th class="r">Dada</th><th class="r">Mom</th></tr>
+    ${weeks.map(w=>`<tr><td>${nice(w.ws,{weekday:undefined,month:'short'})}–${nice(w.we,{weekday:undefined,month:'short'})}<div class="muted small">at ${w.owner==='Dad'?'Dada':'Mom'}'s</div></td>
+      <td class="r money">${money(w.dadPays)}<br><button class="${w.paidDad?'secondary':'green'}" data-paid="${w.ws}|Dad">${w.paidDad?'Paid ✓':'Mark paid'}</button></td>
+      <td class="r money">${w.owner==='Mom'?`${money(w.momPays)}<br><button class="${w.paidMom?'secondary':'green'}" data-paid="${w.ws}|Mom">${w.paidMom?'Paid ✓':'Mark paid'}</button>`:'–'}</td></tr>`).join('')}
+    </table><div class="muted small" style="margin-top:6px">Workouts are always paid by Dada. Homework and jobs are paid by the parent he's with that week.</div></div>
   <div class="card"><h2>Settings</h2>
-    <div class="small muted">Sync: ${esc(syncMsg||'')}${S.lastSync?' · last saved '+new Date(S.lastSync).toLocaleString('en-CA'):''}</div>
-    <div class="row" style="margin-top:10px"><button class="secondary" id="syncnow">Sync now</button><button class="ghost" id="forget">Remove GitHub key from this iPad</button></div>
+    <div class="small muted">Logged in as ${esc(S.loginName||'jahan')}. Sync: ${esc(syncMsg||'')}${S.lastSync?' · last saved '+new Date(S.lastSync).toLocaleString('en-CA'):''}</div>
+    <div class="row" style="margin-top:10px"><button class="secondary" id="syncnow">Sync now</button><button class="ghost" id="forget">Log out of this device</button></div>
   </div>`;
   v.querySelectorAll('[data-r]').forEach(b=>b.onclick=async()=>{ const [s,r]=b.dataset.r.split('|'); const by=await askSign('Workout '+s); if(!by) return; const d=day(s); d.workout=d.workout||{reps:{}}; d.workout.status=r; d.workout.ratedBy=by; d.workout.ratedAt=Date.now(); touch(s); render(); });
   v.querySelectorAll('[data-ok],[data-no]').forEach(b=>b.onclick=async()=>{ const [s,uid]=(b.dataset.ok||b.dataset.no).split('|'); const p=(day(s).paid||[]).find(x=>x.uid===uid); const by=await askSign((b.dataset.ok?'OK: ':'Not OK: ')+(p?p.name:'job')); if(!by) return; if(p){ p.status=b.dataset.ok?'ok':'no'; p.ratedBy=by; p.ratedAt=Date.now(); } touch(s); render(); });
-  v.querySelectorAll('[data-paid]').forEach(b=>b.onclick=async()=>{ const ws=b.dataset.paid; if(!(await askSign('Week paid'))) return; const cur=S.progress.weeksPaid[ws]; S.progress.weeksPaid[ws]={paid:!(cur&&cur.paid), at:Date.now(), amount:weekSummary(ws).total}; S.dirty=true; persist(); scheduleSave(); render(); });
+  v.querySelectorAll('[data-paid]').forEach(b=>b.onclick=async()=>{ const key=b.dataset.paid; const [ws,who]=key.split('|'); if(!(await askSign((who==='Dad'?'Dada':'Mom')+' paid this week'))) return; const cur=S.progress.weeksPaid[key]; const w=weekSummary(ws); S.progress.weeksPaid[key]={paid:!(cur&&cur.paid), at:Date.now(), amount:who==='Dad'?w.dadPays:w.momPays}; S.dirty=true; persist(); scheduleSave(); render(); });
   v.querySelector('#syncnow').onclick=async()=>{ await pull(); await push(); render(); };
-  v.querySelector('#forget').onclick=async()=>{ if(!(await askSign('Remove the GitHub key'))) return; S.token=''; persist(); render(); };
+  v.querySelector('#forget').onclick=async()=>{ if(!(await askSign('Log out of this device'))) return; await push(); S.docId=''; S.progress={version:1,days:{},weeksPaid:{},settings:{}}; persist(); render(); };
+}
+
+function viewLogin(v){
+  v.innerHTML=`<div class="card" style="max-width:440px;margin:30px auto"><h2>Log in</h2>
+    <p class="muted small">Log in once on this device. It stays logged in after that.</p>
+    <label>Name</label><input type="text" id="ln" autocapitalize="none" autocorrect="off" autocomplete="username" value="jahan">
+    <label style="display:block;margin-top:12px">Password</label><input type="password" id="lp" autocapitalize="none" autocorrect="off" autocomplete="current-password">
+    <button class="big" style="width:100%;margin-top:16px" id="lgo">Log in</button><p class="small" id="lmsg"></p></div>`;
+  const go=async()=>{
+    const msg=v.querySelector('#lmsg'); const n=v.querySelector('#ln').value.trim().toLowerCase(); const pw=v.querySelector('#lp').value.trim().toLowerCase();
+    const id=await sha256('jahan-day|'+n+'|'+pw);
+    if((await sha256(id))!==LOGIN_CHECK){ msg.textContent='Wrong name or password. Ask Dada.'; msg.style.color='var(--red)'; return; }
+    msg.textContent='Logging in…'; msg.style.color='';
+    S.docId=id; S.loginName=n; S.dirty=true; persist();
+    await pull(); await push(); render();
+  };
+  v.querySelector('#lgo').onclick=go; v.querySelector('#lp').onkeydown=e=>{ if(e.key==='Enter') go(); };
 }
 
 // ---------- Start ----------
 (async function start(){
   render();
   if('serviceWorker' in navigator){ try{ navigator.serviceWorker.register('sw.js'); }catch(e){} }
-  if(await pull()){ setSync(S.token?'Synced ✓':''); render(); if(S.dirty) scheduleSave(); }
+  if(S.docId && await pull()){ setSync('Synced ✓'); render(); if(S.dirty) scheduleSave(); }
   document.addEventListener('visibilitychange',async()=>{ if(document.visibilityState==='visible'){ TODAY=todayStr(); await pull(); render(); } });
 })();

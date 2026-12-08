@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-09",
+ "title": "Wednesday: fractions, time & « a / à »",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-09-q1",
+     "topic": "mult-facts",
+     "q": "6 × 9 = ?",
+     "choices": [
+      "45",
+      "56",
+      "63",
+      "54"
+     ],
+     "answer": 3,
+     "explain": "6 × 9 = 54. Check: 6 × 10 = 60, minus 6 = 54."
+    },
+    {
+     "id": "2026-12-09-q2",
+     "topic": "fractions",
+     "q": "A pizza is cut into 8 equal slices. 3 slices are eaten. What fraction is left?",
+     "choices": [
+      "3/8",
+      "8/5",
+      "5/8",
+      "5/3"
+     ],
+     "answer": 2,
+     "explain": "8 − 3 = 5 slices left out of 8, so 5/8."
+    },
+    {
+     "id": "2026-12-09-q3",
+     "topic": "fractions",
+     "q": "Which fraction is equal to 1/2?",
+     "choices": [
+      "2/3",
+      "2/5",
+      "3/6",
+      "1/4"
+     ],
+     "answer": 2,
+     "explain": "3 is half of 6, so 3/6 = 1/2."
+    },
+    {
+     "id": "2026-12-09-q4",
+     "topic": "time",
+     "q": "A movie starts at 6:45 p.m. and lasts 1 hour 30 minutes. When does it end?",
+     "choices": [
+      "8:15 p.m.",
+      "7:15 p.m.",
+      "7:45 p.m.",
+      "8:00 p.m."
+     ],
+     "answer": 0,
+     "explain": "6:45 + 1 hour = 7:45. 7:45 + 30 minutes = 8:15."
+    },
+    {
+     "id": "2026-12-09-q5",
+     "topic": "addition",
+     "q": "300 + 450 + 125 = ?",
+     "choices": [
+      "865",
+      "885",
+      "875",
+      "775"
+     ],
+     "answer": 2,
+     "explain": "300 + 450 = 750. 750 + 125 = 875."
+    },
+    {
+     "id": "2026-12-09-q6",
+     "topic": "mult-facts",
+     "q": "Review: 7 × 8 = ?",
+     "choices": [
+      "56",
+      "49",
+      "64",
+      "54"
+     ],
+     "answer": 0,
+     "explain": "Yesterday's fact! 7 × 8 = 56."
+    }
+   ]
+  },
+  {
+   "subject": "English",
+   "emoji": "📝",
+   "questions": [
+    {
+     "id": "2026-12-09-q7",
+     "topic": "plurals",
+     "q": "What is the plural of 'child'?",
+     "choices": [
+      "childes",
+      "children",
+      "childrens",
+      "childs"
+     ],
+     "answer": 1,
+     "explain": "'Child' is special: one child, two children."
+    },
+    {
+     "id": "2026-12-09-q8",
+     "topic": "past-tense",
+     "q": "Yesterday we ___ to the park.",
+     "choices": [
+      "goes",
+      "going",
+      "went",
+      "go"
+     ],
+     "answer": 2,
+     "explain": "'Yesterday' means the past. The past of 'go' is 'went'."
+    },
+    {
+     "id": "2026-12-09-q9",
+     "topic": "capitals",
+     "q": "Which sentence uses capital letters correctly?",
+     "choices": [
+      "my Dog Max likes bones.",
+      "My Dog max likes Bones.",
+      "my dog max likes bones.",
+      "My dog Max likes bones."
+     ],
+     "answer": 3,
+     "explain": "Capitals go at the start of a sentence and on names like Max."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-09-q10",
+     "topic": "homophones",
+     "q": "« Il ___ un chien. »",
+     "choices": [
+      "as",
+      "à",
+      "ont",
+      "a"
+     ],
+     "answer": 3,
+     "explain": "On peut dire « il avait un chien », donc c'est le verbe avoir : a (sans accent)."
+    },
+    {
+     "id": "2026-12-09-q11",
+     "topic": "homophones",
+     "q": "« Je vais ___ l'école. »",
+     "choices": [
+      "as",
+      "a",
+      "est",
+      "à"
+     ],
+     "answer": 3,
+     "explain": "On ne peut pas dire « je vais avait l'école », donc c'est à avec un accent."
+    },
+    {
+     "id": "2026-12-09-q12",
+     "topic": "accord-adjectif",
+     "q": "« des fleurs ___ »",
+     "choices": [
+      "rougent",
+      "rouge",
+      "rouges",
+      "rougee"
+     ],
+     "answer": 2,
+     "explain": "Fleurs est au pluriel, donc l'adjectif prend un s : rouges."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Écris 3 ou 4 phrases pour décrire ton animal préféré. Comment est-il ? Que mange-t-il ?",
+  "tips": "Commence chaque phrase par une majuscule et finis-la par un point.",
+  "minWords": 20
+ }
+}

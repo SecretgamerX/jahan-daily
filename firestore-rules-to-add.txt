@@ -1,0 +1,15 @@
+// Jahan's Day: rules to ADD in Firebase (star-catcher-891e9 > Firestore Database > Rules).
+// Paste this block INSIDE "match /databases/{database}/documents { ... }", next to the
+// existing leaderboards / rsvps / guestbook rules. Do not delete anything. Then click Publish.
+
+    // Jahan's Day progress. The document name is a fingerprint of his login, so only a
+    // device that knows the login can read or save it. Nobody can list or delete.
+    match /jahanday/{id} {
+      allow get: if id.size() == 64;
+      allow list, delete: if false;
+      allow create, update: if id.size() == 64
+        && request.resource.data.keys().hasOnly(['data', 'updatedAt'])
+        && request.resource.data.data is string
+        && request.resource.data.data.size() < 900000
+        && request.resource.data.updatedAt is string;
+    }

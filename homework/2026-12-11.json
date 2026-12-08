@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-11",
+ "title": "Friday: money, patterns & the weekend",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-11-q1",
+     "topic": "money",
+     "q": "You buy a book for $4.75 and pay with a $10 bill. How much change do you get?",
+     "choices": [
+      "$6.25",
+      "$5.25",
+      "$5.75",
+      "$4.25"
+     ],
+     "answer": 1,
+     "explain": "$4.75 + $0.25 = $5. Then $5 more makes $10. $0.25 + $5 = $5.25."
+    },
+    {
+     "id": "2026-12-11-q2",
+     "topic": "patterns",
+     "q": "What comes next? 5, 10, 20, 40, ___",
+     "choices": [
+      "45",
+      "80",
+      "60",
+      "50"
+     ],
+     "answer": 1,
+     "explain": "Each number is doubled: 40 × 2 = 80."
+    },
+    {
+     "id": "2026-12-11-q3",
+     "topic": "mult-facts",
+     "q": "Review: 9 × 6 = ?",
+     "choices": [
+      "56",
+      "45",
+      "54",
+      "63"
+     ],
+     "answer": 2,
+     "explain": "Same as 6 × 9 from Wednesday: 54."
+    },
+    {
+     "id": "2026-12-11-q4",
+     "topic": "division",
+     "q": "28 students make groups of 4. How many groups are there?",
+     "choices": [
+      "6",
+      "7",
+      "24",
+      "8"
+     ],
+     "answer": 1,
+     "explain": "28 ÷ 4 = 7, because 4 × 7 = 28."
+    },
+    {
+     "id": "2026-12-11-q5",
+     "topic": "decimals",
+     "q": "0.5 is the same as…",
+     "choices": [
+      "5",
+      "1/10",
+      "1/5",
+      "1/2"
+     ],
+     "answer": 3,
+     "explain": "0.5 means 5 tenths, which is half: 1/2."
+    },
+    {
+     "id": "2026-12-11-q6",
+     "topic": "area",
+     "q": "A rectangle is 5 squares long and 4 squares wide. What is its area?",
+     "choices": [
+      "20 squares",
+      "18 squares",
+      "25 squares",
+      "9 squares"
+     ],
+     "answer": 0,
+     "explain": "Area = length × width = 5 × 4 = 20 squares."
+    }
+   ]
+  },
+  {
+   "subject": "English",
+   "emoji": "📝",
+   "questions": [
+    {
+     "id": "2026-12-11-q7",
+     "topic": "antonyms",
+     "q": "What is the opposite of 'ancient'?",
+     "choices": [
+      "quiet",
+      "old",
+      "new",
+      "tall"
+     ],
+     "answer": 2,
+     "explain": "Ancient means very old. The opposite is new."
+    },
+    {
+     "id": "2026-12-11-q8",
+     "topic": "synonyms",
+     "q": "Which word means the same as 'huge'?",
+     "choices": [
+      "tiny",
+      "giant",
+      "fast",
+      "soft"
+     ],
+     "answer": 1,
+     "explain": "Huge and giant both mean very big."
+    },
+    {
+     "id": "2026-12-11-q9",
+     "topic": "punctuation",
+     "q": "Which sentence ends correctly?",
+     "choices": [
+      "Where is my hat?",
+      "where is my hat?",
+      "Where is my hat,",
+      "Where is my hat."
+     ],
+     "answer": 0,
+     "explain": "A question ends with a question mark and starts with a capital letter."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-11-q10",
+     "topic": "futur-proche",
+     "q": "« Demain, je ___ jouer au hockey. »",
+     "choices": [
+      "allons",
+      "vas",
+      "vais",
+      "va"
+     ],
+     "answer": 2,
+     "explain": "Avec « je », le verbe aller s'écrit vais : je vais jouer."
+    },
+    {
+     "id": "2026-12-11-q11",
+     "topic": "accord-gn",
+     "q": "Quel groupe du nom est bien accordé ?",
+     "choices": [
+      "un grande arbre",
+      "une petite maisons",
+      "les belle fleurs",
+      "des petits chats"
+     ],
+     "answer": 3,
+     "explain": "Des (pluriel) + petits (pluriel) + chats (pluriel) : tout s'accorde."
+    },
+    {
+     "id": "2026-12-11-q12",
+     "topic": "homophones",
+     "q": "« Ils ___ faim. » (avoir)",
+     "choices": [
+      "on",
+      "sont",
+      "ont",
+      "a"
+     ],
+     "answer": 2,
+     "explain": "Verbe avoir avec « ils » : ils ont. Truc : on peut dire « ils avaient faim »."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Écris 3 ou 4 phrases sur ce que tu aimes faire la fin de semaine.",
+  "tips": "Utilise le mot « parce que » dans une phrase.",
+  "minWords": 20
+ }
+}

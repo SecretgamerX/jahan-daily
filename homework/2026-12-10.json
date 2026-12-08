@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-10",
+ "title": "Thursday: division, measures & polar bears",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-10-q1",
+     "topic": "division",
+     "q": "23 ÷ 4 = ?",
+     "choices": [
+      "5 remainder 2",
+      "6 remainder 1",
+      "5 remainder 3",
+      "4 remainder 7"
+     ],
+     "answer": 2,
+     "explain": "4 × 5 = 20, and 23 − 20 = 3 left over. So 5 remainder 3."
+    },
+    {
+     "id": "2026-12-10-q2",
+     "topic": "measurement",
+     "q": "How many centimetres are in 1 metre?",
+     "choices": [
+      "1 000",
+      "10",
+      "60",
+      "100"
+     ],
+     "answer": 3,
+     "explain": "1 m = 100 cm."
+    },
+    {
+     "id": "2026-12-10-q3",
+     "topic": "geometry",
+     "q": "An angle that is smaller than a right angle is called…",
+     "choices": [
+      "obtuse",
+      "acute",
+      "straight",
+      "round"
+     ],
+     "answer": 1,
+     "explain": "Acute = smaller than a right angle. Obtuse = bigger than a right angle."
+    },
+    {
+     "id": "2026-12-10-q4",
+     "topic": "multiplication",
+     "q": "125 × 4 = ?",
+     "choices": [
+      "400",
+      "500",
+      "450",
+      "525"
+     ],
+     "answer": 1,
+     "explain": "125 × 2 = 250, and 250 × 2 = 500."
+    },
+    {
+     "id": "2026-12-10-q5",
+     "topic": "place-value",
+     "q": "Which number is the biggest?",
+     "choices": [
+      "45 900",
+      "45 909",
+      "45 990",
+      "45 099"
+     ],
+     "answer": 2,
+     "explain": "All start with 45 thousand. Compare the hundreds: 9 hundreds, then the tens: 9 tens wins → 45 990."
+    },
+    {
+     "id": "2026-12-10-q6",
+     "topic": "fractions",
+     "q": "Review: 3/6 is the same as…",
+     "choices": [
+      "1/3",
+      "3/3",
+      "1/2",
+      "2/3"
+     ],
+     "answer": 2,
+     "explain": "3 is half of 6, so 3/6 = 1/2."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "Polar Bears\n\nPolar bears live in the Arctic, near the North Pole. Their fur looks white, but each hair is actually clear and hollow. Under the fur, their skin is black, which helps them soak up heat from the sun. Polar bears are strong swimmers. They can swim for hours to travel between pieces of sea ice, where they hunt seals.",
+   "questions": [
+    {
+     "id": "2026-12-10-q7",
+     "topic": "detail",
+     "q": "Where do polar bears live?",
+     "choices": [
+      "At the South Pole",
+      "In the Arctic",
+      "In the desert",
+      "In the jungle"
+     ],
+     "answer": 1,
+     "explain": "The first sentence says they live in the Arctic, near the North Pole."
+    },
+    {
+     "id": "2026-12-10-q8",
+     "topic": "inference",
+     "q": "Why is black skin useful for a polar bear?",
+     "choices": [
+      "It makes them swim faster",
+      "It helps them soak up heat",
+      "It helps them hide in the snow",
+      "It scares the seals"
+     ],
+     "answer": 1,
+     "explain": "The text says black skin helps them soak up heat from the sun."
+    },
+    {
+     "id": "2026-12-10-q9",
+     "topic": "main-idea",
+     "q": "What is this text mostly about?",
+     "choices": [
+      "A story about seals",
+      "Facts about polar bears",
+      "How to swim",
+      "The South Pole"
+     ],
+     "answer": 1,
+     "explain": "Every sentence gives a fact about polar bears."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-10-q10",
+     "topic": "homophones",
+     "q": "« Le chat ___ noir. »",
+     "choices": [
+      "es",
+      "et",
+      "est",
+      "ai"
+     ],
+     "answer": 2,
+     "explain": "On peut dire « le chat était noir », donc c'est le verbe être : est."
+    },
+    {
+     "id": "2026-12-10-q11",
+     "topic": "conjugaison",
+     "q": "« Vous ___ au parc. » (aller)",
+     "choices": [
+      "vont",
+      "allons",
+      "allez",
+      "va"
+     ],
+     "answer": 2,
+     "explain": "Aller : je vais, tu vas, il va, nous allons, vous allez, ils vont."
+    },
+    {
+     "id": "2026-12-10-q12",
+     "topic": "orthographe",
+     "q": "Lequel est bien écrit ?",
+     "choices": [
+      "des chevals",
+      "des chevaus",
+      "des chevalx",
+      "des chevaux"
+     ],
+     "answer": 3,
+     "explain": "Les mots en -al font souvent -aux au pluriel : un cheval, des chevaux."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "If you could have any animal as a pet, which one would you choose? Write 3 or 4 sentences and say why.",
+  "tips": "Use 'because' in one of your sentences.",
+  "minWords": 25
+ }
+}

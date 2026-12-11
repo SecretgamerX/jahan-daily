@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-13",
+ "title": "Sunday: time, fractions & a lost mitten",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-13-q1",
+     "topic": "time",
+     "q": "Review: Soccer practice starts at 3:45 p.m. and lasts 45 minutes. When does it end?",
+     "choices": [
+      "4:30 p.m.",
+      "4:15 p.m.",
+      "4:00 p.m.",
+      "4:45 p.m."
+     ],
+     "answer": 0,
+     "explain": "3:45 + 15 minutes = 4:00. Then 30 more minutes = 4:30 p.m."
+    },
+    {
+     "id": "2026-12-13-q2",
+     "topic": "mult-facts",
+     "q": "Which multiplication equals 54?",
+     "choices": [
+      "6 × 8",
+      "7 × 7",
+      "6 × 9",
+      "5 × 9"
+     ],
+     "answer": 2,
+     "explain": "6 × 9 = 54. Trick: 6 × 10 = 60, then take away one 6."
+    },
+    {
+     "id": "2026-12-13-q3",
+     "topic": "fractions",
+     "q": "Review: Which fraction is the same as 2/4?",
+     "choices": [
+      "1/4",
+      "1/2",
+      "2/8",
+      "4/2"
+     ],
+     "answer": 1,
+     "explain": "2 out of 4 equal parts is half, so 2/4 = 1/2."
+    },
+    {
+     "id": "2026-12-13-q4",
+     "topic": "measurement",
+     "q": "Review: A rope is 2 metres long. How many centimetres is that?",
+     "choices": [
+      "20 cm",
+      "2 000 cm",
+      "200 cm",
+      "12 cm"
+     ],
+     "answer": 2,
+     "explain": "1 metre = 100 cm, so 2 metres = 200 cm."
+    },
+    {
+     "id": "2026-12-13-q5",
+     "topic": "decimals",
+     "q": "Which decimal is the biggest?",
+     "choices": [
+      "0.3",
+      "0.75",
+      "0.29",
+      "0.8"
+     ],
+     "answer": 3,
+     "explain": "Compare the tenths first: 8 tenths is more than 7, 3 or 2 tenths."
+    },
+    {
+     "id": "2026-12-13-q6",
+     "topic": "division",
+     "q": "96 ÷ 3 = ?",
+     "choices": [
+      "23",
+      "32",
+      "33",
+      "31"
+     ],
+     "answer": 1,
+     "explain": "90 ÷ 3 = 30 and 6 ÷ 3 = 2. 30 + 2 = 32."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Lost Mitten\n\nLeo found a small red mitten in the snow near the school door. It had a tiny snowflake sewn on the thumb. Leo remembered that his classmate Ana always wore red mittens. At recess, he saw Ana looking sad and rubbing her cold hands. Leo walked over and held up the mitten. Ana smiled and said, \"Thank you! My grandma made those.\"",
+   "questions": [
+    {
+     "id": "2026-12-13-q7",
+     "topic": "main-idea",
+     "q": "What is the story mostly about?",
+     "choices": [
+      "Leo builds a snowman",
+      "Leo gives a lost mitten back to Ana",
+      "Ana's grandma knits a hat",
+      "Recess is cancelled"
+     ],
+     "answer": 1,
+     "explain": "The story is about Leo finding Ana's mitten and returning it."
+    },
+    {
+     "id": "2026-12-13-q8",
+     "topic": "inference",
+     "q": "Why was Ana looking sad?",
+     "choices": [
+      "She lost her mitten and her hands were cold",
+      "She did not like recess",
+      "Leo was mean to her",
+      "She wanted to go home"
+     ],
+     "answer": 0,
+     "explain": "She was rubbing her cold hands, and the mitten Leo found was hers."
+    },
+    {
+     "id": "2026-12-13-q9",
+     "topic": "vocabulary",
+     "q": "In the story, 'sewn' means…",
+     "choices": [
+      "painted",
+      "glued",
+      "stitched on with a needle and thread",
+      "drawn"
+     ],
+     "answer": 2,
+     "explain": "Sewn comes from sew: to stitch with a needle and thread."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-13-q10",
+     "topic": "accord-verbe",
+     "q": "« Les oiseaux ___ dans le ciel. »",
+     "choices": [
+      "volent",
+      "vole",
+      "volez",
+      "voles"
+     ],
+     "answer": 0,
+     "explain": "Le sujet « les oiseaux » = ils, donc le verbe finit par -ent : ils volent."
+    },
+    {
+     "id": "2026-12-13-q11",
+     "topic": "homophones",
+     "q": "« Mes cousins ___ très gentils. »",
+     "choices": [
+      "son",
+      "sont",
+      "ont",
+      "on"
+     ],
+     "answer": 1,
+     "explain": "C'est le verbe être : ils sont. Truc : on peut dire « ils étaient »."
+    },
+    {
+     "id": "2026-12-13-q12",
+     "topic": "homophones",
+     "q": "Révision : « Ma sœur ___ un nouveau vélo. »",
+     "choices": [
+      "à",
+      "as",
+      "est",
+      "a"
+     ],
+     "answer": 3,
+     "explain": "C'est le verbe avoir : elle a. Truc : on peut dire « elle avait ». Pas d'accent !"
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Raconte en 3 ou 4 phrases ce que tu as fait aujourd'hui.",
+  "tips": "Utilise « j'ai » au moins une fois (passé composé).",
+  "minWords": 20
+ }
+}

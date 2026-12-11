@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-12",
+ "title": "Saturday: snow math & past tense",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-12-q1",
+     "topic": "mult-facts",
+     "q": "There are 8 bags with 7 apples in each bag. How many apples in all?",
+     "choices": [
+      "54",
+      "56",
+      "48",
+      "63"
+     ],
+     "answer": 1,
+     "explain": "8 × 7 = 56. Trick: 5, 6, 7, 8 → 56 = 7 × 8."
+    },
+    {
+     "id": "2026-12-12-q2",
+     "topic": "place-value",
+     "q": "Which number is 50 000 + 3 000 + 200 + 9?",
+     "choices": [
+      "53 209",
+      "5 329",
+      "53 290",
+      "50 329"
+     ],
+     "answer": 0,
+     "explain": "5 ten-thousands, 3 thousands, 2 hundreds, 0 tens, 9 ones = 53 209."
+    },
+    {
+     "id": "2026-12-12-q3",
+     "topic": "rounding",
+     "q": "Review: Round 4 351 to the nearest thousand.",
+     "choices": [
+      "4 400",
+      "5 000",
+      "4 000",
+      "4 300"
+     ],
+     "answer": 2,
+     "explain": "Look at the hundreds digit: 3 is less than 5, so round down to 4 000."
+    },
+    {
+     "id": "2026-12-12-q4",
+     "topic": "multiplication",
+     "q": "213 × 3 = ?",
+     "choices": [
+      "636",
+      "639",
+      "693",
+      "609"
+     ],
+     "answer": 1,
+     "explain": "200 × 3 = 600, 10 × 3 = 30, 3 × 3 = 9. 600 + 30 + 9 = 639."
+    },
+    {
+     "id": "2026-12-12-q5",
+     "topic": "perimeter",
+     "q": "Review: A square has sides of 7 cm. What is its perimeter?",
+     "choices": [
+      "14 cm",
+      "49 cm",
+      "21 cm",
+      "28 cm"
+     ],
+     "answer": 3,
+     "explain": "A square has 4 equal sides: 7 + 7 + 7 + 7 = 28 cm."
+    },
+    {
+     "id": "2026-12-12-q6",
+     "topic": "money",
+     "q": "Jahan earns 20¢ a day for 5 days. How much does he earn?",
+     "choices": [
+      "$1.00",
+      "$0.25",
+      "$10.00",
+      "$0.50"
+     ],
+     "answer": 0,
+     "explain": "20¢ × 5 = 100¢, and 100¢ = $1.00."
+    }
+   ]
+  },
+  {
+   "subject": "English",
+   "emoji": "📝",
+   "questions": [
+    {
+     "id": "2026-12-12-q7",
+     "topic": "plurals",
+     "q": "What is the plural of 'mouse'?",
+     "choices": [
+      "mouses",
+      "mice",
+      "mices",
+      "mouse"
+     ],
+     "answer": 1,
+     "explain": "Mouse is a special word: one mouse, two mice."
+    },
+    {
+     "id": "2026-12-12-q8",
+     "topic": "past-tense",
+     "q": "Last winter, we ___ a big snowman.",
+     "choices": [
+      "build",
+      "builded",
+      "built",
+      "building"
+     ],
+     "answer": 2,
+     "explain": "The past tense of build is built (not 'builded')."
+    },
+    {
+     "id": "2026-12-12-q9",
+     "topic": "spelling",
+     "q": "Which word is spelled correctly?",
+     "choices": [
+      "becuase",
+      "becose",
+      "beacause",
+      "because"
+     ],
+     "answer": 3,
+     "explain": "B-e-c-a-u-s-e. Tip: Big Elephants Can Always Understand Small Elephants!"
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-12-q10",
+     "topic": "homophones",
+     "q": "« Mes amis ___ un nouveau jeu. »",
+     "choices": [
+      "sont",
+      "on",
+      "son",
+      "ont"
+     ],
+     "answer": 3,
+     "explain": "C'est le verbe avoir : ils ont. Truc : on peut dire « ils avaient »."
+    },
+    {
+     "id": "2026-12-12-q11",
+     "topic": "passe-compose",
+     "q": "« Hier, j'___ mangé une pomme. »",
+     "choices": [
+      "ai",
+      "est",
+      "as",
+      "a"
+     ],
+     "answer": 0,
+     "explain": "Passé composé avec avoir : j'ai mangé."
+    },
+    {
+     "id": "2026-12-12-q12",
+     "topic": "homophones",
+     "q": "« Mon frère ___ grand. »",
+     "choices": [
+      "et",
+      "est",
+      "ai",
+      "es"
+     ],
+     "answer": 1,
+     "explain": "C'est le verbe être : il est. Truc : on peut dire « était »."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Describe your perfect snow day. What would you do? Write 3 or 4 sentences.",
+  "tips": "Start each sentence with a capital letter and end it with a period.",
+  "minWords": 25
+ }
+}

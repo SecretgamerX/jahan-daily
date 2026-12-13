@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-14",
+ "title": "Monday: cookies, cubes & the class plant",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-14-q1",
+     "topic": "multiplication",
+     "q": "Review: 132 × 4 = ?",
+     "choices": [
+      "428",
+      "518",
+      "528",
+      "538"
+     ],
+     "answer": 2,
+     "explain": "100 × 4 = 400, 30 × 4 = 120, 2 × 4 = 8. 400 + 120 + 8 = 528."
+    },
+    {
+     "id": "2026-12-14-q2",
+     "topic": "mult-facts",
+     "q": "Review: A box has 7 rows of 8 chocolates. How many chocolates are in the box?",
+     "choices": [
+      "56",
+      "54",
+      "48",
+      "63"
+     ],
+     "answer": 0,
+     "explain": "7 × 8 = 56. Trick: 5, 6, 7, 8 → 56 = 7 × 8!"
+    },
+    {
+     "id": "2026-12-14-q3",
+     "topic": "geometry",
+     "q": "How many faces does a cube have?",
+     "choices": [
+      "4",
+      "8",
+      "12",
+      "6"
+     ],
+     "answer": 3,
+     "explain": "A cube is like a dice: top, bottom, front, back, left and right = 6 faces."
+    },
+    {
+     "id": "2026-12-14-q4",
+     "topic": "division",
+     "q": "45 cookies are shared equally in 5 boxes. How many cookies go in each box?",
+     "choices": [
+      "8",
+      "9",
+      "7",
+      "10"
+     ],
+     "answer": 1,
+     "explain": "45 ÷ 5 = 9, because 5 × 9 = 45."
+    },
+    {
+     "id": "2026-12-14-q5",
+     "topic": "fractions",
+     "q": "A pizza has 8 equal slices. Jahan eats 3. What fraction of the pizza is left?",
+     "choices": [
+      "3/8",
+      "8/5",
+      "5/8",
+      "5/3"
+     ],
+     "answer": 2,
+     "explain": "8 − 3 = 5 slices left, out of 8 slices. That is 5/8."
+    },
+    {
+     "id": "2026-12-14-q6",
+     "topic": "perimeter",
+     "q": "Review: A rectangle is 8 cm long and 2 cm wide. What is its perimeter?",
+     "choices": [
+      "16 cm",
+      "20 cm",
+      "10 cm",
+      "18 cm"
+     ],
+     "answer": 1,
+     "explain": "Add all 4 sides: 8 + 2 + 8 + 2 = 20 cm."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Class Plant\n\nMs. Roy's class has a bean plant on the windowsill. Every Monday, one student gets the job of watering it. Last week, Sam forgot, and the leaves started to droop. The next morning, Sam gave the plant a big drink of water. By lunch, the leaves were standing up tall again.",
+   "questions": [
+    {
+     "id": "2026-12-14-q7",
+     "topic": "detail",
+     "q": "Where is the bean plant?",
+     "choices": [
+      "In the gym",
+      "In Sam's backpack",
+      "In the library",
+      "On the windowsill"
+     ],
+     "answer": 3,
+     "explain": "The first sentence says the plant is on the windowsill."
+    },
+    {
+     "id": "2026-12-14-q8",
+     "topic": "vocabulary",
+     "q": "In the story, 'droop' means…",
+     "choices": [
+      "hang down",
+      "grow taller",
+      "turn red",
+      "fall off a table"
+     ],
+     "answer": 0,
+     "explain": "Droop means to hang down because it is weak or tired. Later the leaves stand up tall again."
+    },
+    {
+     "id": "2026-12-14-q9",
+     "topic": "capitals",
+     "q": "Review: Which sentence has capital letters in the right places?",
+     "choices": [
+      "on monday, sam watered the plant.",
+      "On monday, Sam watered the plant.",
+      "On Monday, Sam watered the plant.",
+      "On Monday, sam watered the Plant."
+     ],
+     "answer": 2,
+     "explain": "Capitals go at the start of a sentence, on names (Sam) and on days of the week (Monday)."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-14-q10",
+     "topic": "homophones",
+     "q": "« Le chien ___ dans le jardin. »",
+     "choices": [
+      "et",
+      "est",
+      "es",
+      "ait"
+     ],
+     "answer": 1,
+     "explain": "C'est le verbe être : il est. Truc : on peut dire « il était »."
+    },
+    {
+     "id": "2026-12-14-q11",
+     "topic": "homophones",
+     "q": "« Mes parents ___ une voiture rouge. »",
+     "choices": [
+      "on",
+      "onts",
+      "sont",
+      "ont"
+     ],
+     "answer": 3,
+     "explain": "C'est le verbe avoir : ils ont. Truc : on peut dire « ils avaient »."
+    },
+    {
+     "id": "2026-12-14-q12",
+     "topic": "classes-de-mots",
+     "q": "Dans la phrase « Le petit chat dort. », quel mot est un adjectif ?",
+     "choices": [
+      "petit",
+      "chat",
+      "dort",
+      "Le"
+     ],
+     "answer": 0,
+     "explain": "Un adjectif décrit le nom. « Petit » dit comment est le chat."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Imagine you found a magic backpack. What is inside, and what would you do with it? Write 3 or 4 sentences.",
+  "tips": "Start each sentence with a capital letter and end it with a period.",
+  "minWords": 22
+ }
+}

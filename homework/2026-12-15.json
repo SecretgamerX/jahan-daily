@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-15",
+ "title": "Tuesday: skating, snacks & the hockey game",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-15-q1",
+     "topic": "rounding",
+     "q": "Round 3 467 to the nearest ten.",
+     "choices": ["3 460", "3 500", "3 470", "3 400"],
+     "answer": 2,
+     "explain": "Look at the ones digit: 7. It is 5 or more, so round up: 3 467 → 3 470."
+    },
+    {
+     "id": "2026-12-15-q2",
+     "topic": "time",
+     "q": "Review: Skating starts at 4:30 p.m. and lasts 1 hour 15 minutes. When does it end?",
+     "choices": ["5:45 p.m.", "5:15 p.m.", "6:15 p.m.", "5:30 p.m."],
+     "answer": 0,
+     "explain": "4:30 + 1 hour = 5:30. Then 5:30 + 15 minutes = 5:45 p.m."
+    },
+    {
+     "id": "2026-12-15-q3",
+     "topic": "measurement",
+     "q": "Review: How many grams are in 1 kilogram?",
+     "choices": ["10 g", "100 g", "60 g", "1 000 g"],
+     "answer": 3,
+     "explain": "Kilo means 1 000. So 1 kilogram = 1 000 grams, just like 1 kilometre = 1 000 metres."
+    },
+    {
+     "id": "2026-12-15-q4",
+     "topic": "multiplication",
+     "q": "46 × 3 = ?",
+     "choices": ["128", "138", "148", "126"],
+     "answer": 1,
+     "explain": "40 × 3 = 120 and 6 × 3 = 18. 120 + 18 = 138."
+    },
+    {
+     "id": "2026-12-15-q5",
+     "topic": "money",
+     "q": "A granola bar costs $1.25. How much do 3 granola bars cost?",
+     "choices": ["$3.25", "$3.50", "$3.75", "$4.00"],
+     "answer": 2,
+     "explain": "$1 × 3 = $3 and 25¢ × 3 = 75¢. Together: $3.75."
+    },
+    {
+     "id": "2026-12-15-q6",
+     "topic": "word-problem",
+     "q": "A hockey team has 63 pucks. The coach puts them in 7 equal buckets. How many pucks are in each bucket?",
+     "choices": ["8", "7", "6", "9"],
+     "answer": 3,
+     "explain": "63 ÷ 7 = 9, because 7 × 9 = 63."
+    }
+   ]
+  },
+  {
+   "subject": "English",
+   "emoji": "📖",
+   "questions": [
+    {
+     "id": "2026-12-15-q7",
+     "topic": "past-tense",
+     "q": "Review: Last night, I ___ a great book before bed.",
+     "choices": ["read", "reading", "reads", "will read"],
+     "answer": 0,
+     "explain": "'Last night' is in the past. The past of 'read' is also spelled 'read' (it sounds like 'red')."
+    },
+    {
+     "id": "2026-12-15-q8",
+     "topic": "plurals",
+     "q": "Review: What is the plural of 'foot'?",
+     "choices": ["foots", "feet", "feets", "footes"],
+     "answer": 1,
+     "explain": "'Foot' is a tricky word: one foot, two feet. Like tooth → teeth and goose → geese."
+    },
+    {
+     "id": "2026-12-15-q9",
+     "topic": "synonyms",
+     "q": "Which word means the same as 'quick'?",
+     "choices": ["slow", "quiet", "fast", "tired"],
+     "answer": 2,
+     "explain": "Quick and fast both mean moving with speed. 'Slow' is the opposite."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-15-q10",
+     "topic": "homophones",
+     "q": "« Mes bottes ___ mouillées. »",
+     "choices": ["son", "sont", "sons", "sonts"],
+     "answer": 1,
+     "explain": "C'est le verbe être : elles sont. Truc : on peut dire « elles étaient »."
+    },
+    {
+     "id": "2026-12-15-q11",
+     "topic": "conjugaison",
+     "q": "« Nous ___ nos devoirs. » (finir, au présent)",
+     "choices": ["finons", "finirons", "finissez", "finissons"],
+     "answer": 3,
+     "explain": "Finir au présent : je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent."
+    },
+    {
+     "id": "2026-12-15-q12",
+     "topic": "accord-adjectif",
+     "q": "« une ___ maison »",
+     "choices": ["grande", "grand", "grands", "grandes"],
+     "answer": 0,
+     "explain": "« Maison » est féminin et singulier, alors l'adjectif aussi : une grande maison."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Quel est ton sport d'hiver préféré ? Écris 3 ou 4 phrases pour dire pourquoi tu l'aimes.",
+  "tips": "Commence chaque phrase par une majuscule et termine-la par un point.",
+  "minWords": 22
+ }
+}

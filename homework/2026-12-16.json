@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-16",
+ "title": "Wednesday: birds, books & a winter snack",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-16-q1",
+     "topic": "rounding",
+     "q": "Review: Round 5 762 to the nearest hundred.",
+     "choices": ["5 700", "5 800", "6 000", "5 760"],
+     "answer": 1,
+     "explain": "For the nearest hundred, look at the tens digit: 6. It is 5 or more, so round up: 5 762 → 5 800."
+    },
+    {
+     "id": "2026-12-16-q2",
+     "topic": "place-value",
+     "q": "In the number 84 362, what is the value of the digit 4?",
+     "choices": ["4", "40", "400", "4 000"],
+     "answer": 3,
+     "explain": "84 362 = 80 000 + 4 000 + 300 + 60 + 2. The 4 is in the thousands place, so it is worth 4 000."
+    },
+    {
+     "id": "2026-12-16-q3",
+     "topic": "division",
+     "q": "84 ÷ 4 = ?",
+     "choices": ["21", "22", "24", "20"],
+     "answer": 0,
+     "explain": "80 ÷ 4 = 20 and 4 ÷ 4 = 1. 20 + 1 = 21. Check: 21 × 4 = 84."
+    },
+    {
+     "id": "2026-12-16-q4",
+     "topic": "patterns",
+     "q": "What comes next? 3, 7, 11, 15, ___",
+     "choices": ["18", "20", "19", "17"],
+     "answer": 2,
+     "explain": "Each number is 4 more than the one before: 15 + 4 = 19."
+    },
+    {
+     "id": "2026-12-16-q5",
+     "topic": "measurement",
+     "q": "A new pencil is about 18 ___ long.",
+     "choices": ["millimetres", "centimetres", "metres", "kilometres"],
+     "answer": 1,
+     "explain": "A pencil is a bit longer than your hand, so 18 centimetres makes sense. 18 metres would be longer than a school bus!"
+    },
+    {
+     "id": "2026-12-16-q6",
+     "topic": "word-problem",
+     "q": "Jahan reads 12 pages every day. How many pages does he read in 6 days?",
+     "choices": ["62", "18", "66", "72"],
+     "answer": 3,
+     "explain": "12 × 6: 10 × 6 = 60 and 2 × 6 = 12. 60 + 12 = 72 pages."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Bird Feeder\n\nEvery winter, Grandpa hangs a bird feeder outside the kitchen window. He fills it with sunflower seeds each morning. Small birds called chickadees visit first. They grab one seed and fly to a nearby branch to crack it open. When the snow is deep, the feeder gets very busy. Grandpa says it is hard for birds to find food under the snow.",
+   "questions": [
+    {
+     "id": "2026-12-16-q7",
+     "topic": "main-idea",
+     "q": "What is this text mostly about?",
+     "choices": ["How to build a snowman", "Grandpa's kitchen", "Birds visiting Grandpa's feeder in winter", "Where sunflowers grow"],
+     "answer": 2,
+     "explain": "Almost every sentence talks about the feeder and the birds that come to it in winter."
+    },
+    {
+     "id": "2026-12-16-q8",
+     "topic": "inference",
+     "q": "Why does the feeder get busier when the snow is deep?",
+     "choices": ["The birds can't find food on the ground", "The birds like cold seeds", "Grandpa puts out more feeders", "The chickadees are sleeping"],
+     "answer": 0,
+     "explain": "The last sentence says food is hard to find under the snow, so more birds come to the feeder."
+    },
+    {
+     "id": "2026-12-16-q9",
+     "topic": "vocabulary",
+     "q": "In the text, 'nearby' means…",
+     "choices": ["very high", "far away", "covered in snow", "close"],
+     "answer": 3,
+     "explain": "'Nearby' means close. The chickadees fly to a branch that is close to the feeder."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-16-q10",
+     "topic": "homophones",
+     "q": "Révision : « Jahan ___ une tuque bleue. »",
+     "choices": ["à", "a", "as", "ah"],
+     "answer": 1,
+     "explain": "C'est le verbe avoir : il a. Truc : on peut dire « Jahan avait une tuque bleue »."
+    },
+    {
+     "id": "2026-12-16-q11",
+     "topic": "homophones",
+     "q": "« Le chat ___ le chien dorment ensemble. »",
+     "choices": ["et", "est", "es", "ai"],
+     "answer": 0,
+     "explain": "« Et » veut dire « avec » ou « en plus ». Truc : on peut dire « le chat et puis le chien »."
+    },
+    {
+     "id": "2026-12-16-q12",
+     "topic": "passe-compose",
+     "q": "« Hier, nous ___ joué au soccer. » (passé composé)",
+     "choices": ["sommes", "avez", "avons", "ont"],
+     "answer": 2,
+     "explain": "Au passé composé, jouer se conjugue avec avoir : nous avons joué."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "What is your favourite winter snack or meal? Write 3 or 4 sentences about how it looks, smells and tastes.",
+  "tips": "Use describing words like warm, crunchy or sweet. End each sentence with a period.",
+  "minWords": 23
+ }
+}

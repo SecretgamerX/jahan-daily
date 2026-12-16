@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-17",
+ "title": "Thursday: sleds, decimals & my bedroom",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-17-q1",
+     "topic": "mult-facts",
+     "q": "Review: There are 6 shelves with 9 toy cars on each shelf. How many toy cars are there?",
+     "choices": ["48", "63", "45", "54"],
+     "answer": 3,
+     "explain": "6 × 9 = 54. Trick: 6 × 10 = 60, then take away 6: 60 − 6 = 54."
+    },
+    {
+     "id": "2026-12-17-q2",
+     "topic": "fractions",
+     "q": "Review: Which of these fractions is equal to 1/2?",
+     "choices": ["3/8", "4/8", "4/6", "1/8"],
+     "answer": 1,
+     "explain": "Half of 8 is 4, so 4/8 is the same as 1/2."
+    },
+    {
+     "id": "2026-12-17-q3",
+     "topic": "decimals",
+     "q": "2.4 + 1.3 = ?",
+     "choices": ["3.7", "3.1", "4.7", "37"],
+     "answer": 0,
+     "explain": "Add the ones: 2 + 1 = 3. Add the tenths: 4 + 3 = 7. The answer is 3.7."
+    },
+    {
+     "id": "2026-12-17-q4",
+     "topic": "area",
+     "q": "A rectangular rug is 7 squares long and 3 squares wide. What is its area?",
+     "choices": ["10 squares", "20 squares", "21 squares", "24 squares"],
+     "answer": 2,
+     "explain": "Area = length × width. 7 × 3 = 21 squares."
+    },
+    {
+     "id": "2026-12-17-q5",
+     "topic": "subtraction",
+     "q": "500 − 175 = ?",
+     "choices": ["425", "335", "375", "325"],
+     "answer": 3,
+     "explain": "500 − 100 = 400. Then 400 − 75 = 325. Check: 325 + 175 = 500."
+    },
+    {
+     "id": "2026-12-17-q6",
+     "topic": "word-problem",
+     "q": "A sled holds 4 kids. How many sleds are needed for 32 kids to ride at the same time?",
+     "choices": ["7", "8", "9", "28"],
+     "answer": 1,
+     "explain": "32 ÷ 4 = 8, because 8 × 4 = 32. They need 8 sleds."
+    }
+   ]
+  },
+  {
+   "subject": "English",
+   "emoji": "📝",
+   "questions": [
+    {
+     "id": "2026-12-17-q7",
+     "topic": "past-tense",
+     "q": "Review: Yesterday, the puppy ___ across the yard.",
+     "choices": ["runned", "run", "ran", "running"],
+     "answer": 2,
+     "explain": "'Run' is a special verb. In the past, we say 'ran'."
+    },
+    {
+     "id": "2026-12-17-q8",
+     "topic": "contractions",
+     "q": "Which word is the short way to write 'do not'?",
+     "choices": ["don't", "dont", "do'nt", "didn't"],
+     "answer": 0,
+     "explain": "The apostrophe takes the place of the missing 'o': do not → don't."
+    },
+    {
+     "id": "2026-12-17-q9",
+     "topic": "homophones-en",
+     "q": "The kids put on ___ boots before going outside.",
+     "choices": ["there", "they're", "they", "their"],
+     "answer": 3,
+     "explain": "'Their' means it belongs to them. 'There' is a place, and 'they're' means 'they are'."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-17-q10",
+     "topic": "homophones",
+     "q": "« Léa met ___ manteau avant de sortir. »",
+     "choices": ["sont", "son", "sons", "sonts"],
+     "answer": 1,
+     "explain": "« Son » veut dire « le sien » : on peut dire « mon manteau ». « Sont » vient du verbe être (étaient)."
+    },
+    {
+     "id": "2026-12-17-q11",
+     "topic": "futur-proche",
+     "q": "« Ce soir, nous ___ regarder un film. »",
+     "choices": ["allez", "vont", "allons", "vais"],
+     "answer": 2,
+     "explain": "Avec « nous », le verbe aller devient « allons » : nous allons regarder."
+    },
+    {
+     "id": "2026-12-17-q12",
+     "topic": "accord-adjectif",
+     "q": "« Ma sœur est ___ de jouer dehors. »",
+     "choices": ["heureuse", "heureux", "heureuses", "heureue"],
+     "answer": 0,
+     "explain": "« Ma sœur » est féminin singulier. « Heureux » devient « heureuse »."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Décris ta chambre en 3 ou 4 phrases. Qu'est-ce qu'on y trouve ? Qu'est-ce que tu aimes le plus ?",
+  "tips": "Relis tes phrases : as-tu mis une majuscule au début et un point à la fin ?",
+  "minWords": 22
+ }
+}

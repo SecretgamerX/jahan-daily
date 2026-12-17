@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-18",
+ "title": "Friday: skating, shapes & a frozen pond",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-18-q1",
+     "topic": "mult-facts",
+     "q": "Review: 56 ÷ 8 = ?",
+     "choices": [
+      "6",
+      "8",
+      "7",
+      "9"
+     ],
+     "answer": 2,
+     "explain": "Think of the times table: 7 × 8 = 56, so 56 ÷ 8 = 7."
+    },
+    {
+     "id": "2026-12-18-q2",
+     "topic": "time",
+     "q": "Review: A family movie starts at 6:15 p.m. and lasts 1 hour 45 minutes. When does it end?",
+     "choices": [
+      "8:00 p.m.",
+      "7:45 p.m.",
+      "7:60 p.m.",
+      "8:15 p.m."
+     ],
+     "answer": 0,
+     "explain": "6:15 + 1 hour = 7:15. Then 7:15 + 45 minutes = 8:00 p.m."
+    },
+    {
+     "id": "2026-12-18-q3",
+     "topic": "place-value",
+     "q": "Which number comes right after 69 999?",
+     "choices": [
+      "69 910",
+      "60 000",
+      "79 999",
+      "70 000"
+     ],
+     "answer": 3,
+     "explain": "Add 1 to 69 999. All the 9s turn into 0s and the 6 becomes 7: 70 000."
+    },
+    {
+     "id": "2026-12-18-q4",
+     "topic": "decimals",
+     "q": "5.6 − 2.4 = ?",
+     "choices": [
+      "3.0",
+      "3.2",
+      "2.2",
+      "8.0"
+     ],
+     "answer": 1,
+     "explain": "Ones: 5 − 2 = 3. Tenths: 6 − 4 = 2. The answer is 3.2."
+    },
+    {
+     "id": "2026-12-18-q5",
+     "topic": "geometry",
+     "q": "Which shape has exactly one pair of parallel sides?",
+     "choices": [
+      "square",
+      "rectangle",
+      "trapezoid",
+      "rhombus"
+     ],
+     "answer": 2,
+     "explain": "This trapezoid has just one pair of parallel sides. The other three shapes each have two pairs."
+    },
+    {
+     "id": "2026-12-18-q6",
+     "topic": "word-problem",
+     "q": "Dad buys 4 hot chocolates at $2 each and 1 muffin for $3. How much does he pay in all?",
+     "choices": [
+      "$11",
+      "$9",
+      "$14",
+      "$8"
+     ],
+     "answer": 0,
+     "explain": "First the hot chocolates: 4 × $2 = $8. Then add the muffin: $8 + $3 = $11."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Frozen Pond\n\nNora could not wait to skate on the pond behind her aunt's house. On Saturday, she ran to the shore with her skates in her hand. \"Stop there,\" said her aunt. She drilled a small hole near the edge and measured the ice with a ruler. \"We need a few more cold nights,\" she said. So they went to the town rink instead, and Nora skated until her cheeks were pink.",
+   "questions": [
+    {
+     "id": "2026-12-18-q7",
+     "topic": "detail",
+     "q": "What did Nora's aunt use to check the ice?",
+     "choices": [
+      "A hockey stick",
+      "A drill and a ruler",
+      "A big rock",
+      "A shovel"
+     ],
+     "answer": 1,
+     "explain": "The text says she drilled a small hole and measured the ice with a ruler."
+    },
+    {
+     "id": "2026-12-18-q8",
+     "topic": "inference",
+     "q": "Why did Nora's aunt say they had to wait?",
+     "choices": [
+      "She forgot her skates",
+      "It was too dark",
+      "She wanted to go home for lunch",
+      "The ice was too thin to be safe"
+     ],
+     "answer": 3,
+     "explain": "She measured the ice first, then said it needed more cold nights. That tells us it was not thick enough yet."
+    },
+    {
+     "id": "2026-12-18-q9",
+     "topic": "past-tense",
+     "q": "Review: Which sentence is written correctly in the past?",
+     "choices": [
+      "Nora goed home.",
+      "Nora go home yesterday.",
+      "Nora went home.",
+      "Nora wented home."
+     ],
+     "answer": 2,
+     "explain": "'Go' is a special verb. In the past, we say 'went'."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-18-q10",
+     "topic": "homophones",
+     "q": "Révision : « Nous allons ___ la patinoire. »",
+     "choices": [
+      "à",
+      "a",
+      "as",
+      "ont"
+     ],
+     "answer": 0,
+     "explain": "On ne peut pas dire « nous allons avait la patinoire », alors on écrit « à » avec un accent."
+    },
+    {
+     "id": "2026-12-18-q11",
+     "topic": "classes-mots",
+     "q": "Dans la phrase « Ma cousine dessine un renard. », quel mot est un verbe ?",
+     "choices": [
+      "cousine",
+      "renard",
+      "un",
+      "dessine"
+     ],
+     "answer": 3,
+     "explain": "On peut dire « ne dessine pas » : « dessine » est donc le verbe."
+    },
+    {
+     "id": "2026-12-18-q12",
+     "topic": "conjugaison",
+     "q": "« Tu ___ une chanson. » (chanter, au présent)",
+     "choices": [
+      "chante",
+      "chantes",
+      "chantent",
+      "chantez"
+     ],
+     "answer": 1,
+     "explain": "Avec « tu », les verbes en -er finissent par -es : tu chantes."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Think of something you are good at. Write 3 or 4 sentences to teach a friend how to do it.",
+  "tips": "Use words like first, then and last. Start each sentence with a capital letter.",
+  "minWords": 24
+ }
+}

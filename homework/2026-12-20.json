@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-20",
+ "title": "Sunday: snow forts, toonies & patterns",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-20-q1",
+     "topic": "rounding",
+     "q": "Review: Round 6 238 to the nearest hundred.",
+     "choices": [
+      "6 300",
+      "6 000",
+      "6 240",
+      "6 200"
+     ],
+     "answer": 3,
+     "explain": "Look at the tens digit: 3. It is less than 5, so we keep 2 hundreds: 6 200."
+    },
+    {
+     "id": "2026-12-20-q2",
+     "topic": "mult-facts",
+     "q": "8 × 6 = ?",
+     "choices": [
+      "42",
+      "48",
+      "54",
+      "46"
+     ],
+     "answer": 1,
+     "explain": "8 × 6 = 48. Trick: 8 × 5 = 40, plus one more 8 makes 48."
+    },
+    {
+     "id": "2026-12-20-q3",
+     "topic": "division",
+     "q": "75 ÷ 5 = ?",
+     "choices": [
+      "15",
+      "13",
+      "25",
+      "17"
+     ],
+     "answer": 0,
+     "explain": "50 ÷ 5 = 10 and 25 ÷ 5 = 5. Then 10 + 5 = 15."
+    },
+    {
+     "id": "2026-12-20-q4",
+     "topic": "time",
+     "q": "Swimming class starts at 10:20 a.m. and ends at 11:05 a.m. How long is the class?",
+     "choices": [
+      "35 minutes",
+      "45 minutes",
+      "55 minutes",
+      "85 minutes"
+     ],
+     "answer": 1,
+     "explain": "From 10:20 to 11:00 is 40 minutes. From 11:00 to 11:05 is 5 more. 40 + 5 = 45 minutes."
+    },
+    {
+     "id": "2026-12-20-q5",
+     "topic": "money",
+     "q": "You have 2 toonies and 3 quarters. How much money do you have?",
+     "choices": [
+      "$2.75",
+      "$4.30",
+      "$4.75",
+      "$5.03"
+     ],
+     "answer": 2,
+     "explain": "2 toonies = $4.00. 3 quarters = 75¢. Together: $4.75."
+    },
+    {
+     "id": "2026-12-20-q6",
+     "topic": "patterns",
+     "q": "What is the missing number? 12, 24, ___, 48, 60",
+     "choices": [
+      "30",
+      "40",
+      "34",
+      "36"
+     ],
+     "answer": 3,
+     "explain": "The pattern adds 12 each time: 24 + 12 = 36."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Snow Fort\n\nAfter the big storm, Sam and his sister Lily decided to build a snow fort. They rolled giant snowballs and stacked them into thick walls. Sam's hands got so cold that he had to go inside to warm up. While he was gone, Lily packed snow into the gaps so the walls were sturdy. When Sam came back, he grinned and said the fort looked like a real castle.",
+   "questions": [
+    {
+     "id": "2026-12-20-q7",
+     "topic": "main-idea",
+     "q": "What is this story mainly about?",
+     "choices": [
+      "A storm that broke a window",
+      "Two kids building a snow fort",
+      "Sam's new mittens",
+      "A trip to a real castle"
+     ],
+     "answer": 1,
+     "explain": "Most of the sentences tell how Sam and Lily build their snow fort."
+    },
+    {
+     "id": "2026-12-20-q8",
+     "topic": "vocabulary",
+     "q": "In the story, 'sturdy' means…",
+     "choices": [
+      "strong and solid",
+      "wet and soft",
+      "tall and thin",
+      "cold and icy"
+     ],
+     "answer": 0,
+     "explain": "Lily filled the gaps so the walls would not fall down. Sturdy means strong and solid."
+    },
+    {
+     "id": "2026-12-20-q9",
+     "topic": "plurals",
+     "q": "Review: What is the plural of 'tooth'?",
+     "choices": [
+      "tooths",
+      "teeths",
+      "teeth",
+      "toothes"
+     ],
+     "answer": 2,
+     "explain": "'Tooth' is a special word. One tooth, two teeth (like foot and feet)."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-20-q10",
+     "topic": "conjugaison",
+     "q": "« Mon frère et moi, nous ___ des biscuits. » (faire, au présent)",
+     "choices": [
+      "faisons",
+      "font",
+      "fait",
+      "faites"
+     ],
+     "answer": 0,
+     "explain": "Avec « nous », le verbe faire devient « faisons »."
+    },
+    {
+     "id": "2026-12-20-q11",
+     "topic": "homophones",
+     "q": "« Il fait froid ___ il neige. »",
+     "choices": [
+      "est",
+      "ait",
+      "é",
+      "et"
+     ],
+     "answer": 3,
+     "explain": "On peut dire « et puis » : il fait froid et puis il neige. Alors on écrit « et »."
+    },
+    {
+     "id": "2026-12-20-q12",
+     "topic": "passe-compose",
+     "q": "« Hier, Léa ___ un bonhomme de neige. »",
+     "choices": [
+      "à fait",
+      "as fait",
+      "a fait",
+      "ont fait"
+     ],
+     "answer": 2,
+     "explain": "Avec « Léa » (elle), on dit « elle a fait ». « a » est le verbe avoir, sans accent."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Invent a brand-new winter sport! Write 3 or 4 sentences to tell its name and explain how to play it.",
+  "tips": "Use words like first, then and last. Start each sentence with a capital letter.",
+  "minWords": 23
+ }
+}

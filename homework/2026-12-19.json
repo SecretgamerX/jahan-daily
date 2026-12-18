@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-19",
+ "title": "Saturday: gardens, stickers & snowy hills",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-19-q1",
+     "topic": "perimeter",
+     "q": "Review: A rectangular garden is 9 m long and 4 m wide. What is its perimeter?",
+     "choices": [
+      "13 m",
+      "36 m",
+      "26 m",
+      "22 m"
+     ],
+     "answer": 2,
+     "explain": "Add all four sides: 9 + 4 + 9 + 4 = 26 m."
+    },
+    {
+     "id": "2026-12-19-q2",
+     "topic": "multiplication",
+     "q": "Review: 214 × 3 = ?",
+     "choices": [
+      "642",
+      "624",
+      "217",
+      "632"
+     ],
+     "answer": 0,
+     "explain": "Multiply each part: 200 × 3 = 600, 10 × 3 = 30, 4 × 3 = 12. Then 600 + 30 + 12 = 642."
+    },
+    {
+     "id": "2026-12-19-q3",
+     "topic": "place-value",
+     "q": "Which number is 40 000 + 600 + 7?",
+     "choices": [
+      "4 067",
+      "40 670",
+      "46 007",
+      "40 607"
+     ],
+     "answer": 3,
+     "explain": "4 ten thousands, 0 thousands, 6 hundreds, 0 tens and 7 ones: 40 607."
+    },
+    {
+     "id": "2026-12-19-q4",
+     "topic": "fractions",
+     "q": "A cake is cut into 5 equal pieces. Mia eats 2 pieces. What fraction of the cake is left?",
+     "choices": [
+      "2/5",
+      "3/5",
+      "5/5",
+      "1/5"
+     ],
+     "answer": 1,
+     "explain": "5 pieces − 2 pieces = 3 pieces left, so 3/5 of the cake is left."
+    },
+    {
+     "id": "2026-12-19-q5",
+     "topic": "measurement",
+     "q": "Which unit is best to measure the length of a hockey rink?",
+     "choices": [
+      "metres",
+      "grams",
+      "millimetres",
+      "litres"
+     ],
+     "answer": 0,
+     "explain": "A rink is long, so we use metres. Grams measure mass and litres measure liquids."
+    },
+    {
+     "id": "2026-12-19-q6",
+     "topic": "word-problem",
+     "q": "Jahan puts 48 stickers on 6 pages, the same number on each page. How many stickers are on each page?",
+     "choices": [
+      "6",
+      "7",
+      "9",
+      "8"
+     ],
+     "answer": 3,
+     "explain": "48 ÷ 6 = 8, because 6 × 8 = 48."
+    }
+   ]
+  },
+  {
+   "subject": "English",
+   "emoji": "📝",
+   "questions": [
+    {
+     "id": "2026-12-19-q7",
+     "topic": "capitals",
+     "q": "Review: Pick the sentence with correct capital letters.",
+     "choices": [
+      "we visited montreal on monday.",
+      "We visited Montreal on Monday.",
+      "We visited montreal on Monday.",
+      "we Visited Montreal on monday."
+     ],
+     "answer": 1,
+     "explain": "The first word of a sentence, names of places (Montreal) and days of the week (Monday) start with a capital letter."
+    },
+    {
+     "id": "2026-12-19-q8",
+     "topic": "punctuation",
+     "q": "Which sentence should end with a question mark?",
+     "choices": [
+      "I like hot chocolate",
+      "The snow is deep",
+      "Where are my mittens",
+      "Jahan laughed"
+     ],
+     "answer": 2,
+     "explain": "'Where are my mittens' asks something, so it ends with a question mark (?)."
+    },
+    {
+     "id": "2026-12-19-q9",
+     "topic": "antonyms",
+     "q": "What is the opposite of 'freezing'?",
+     "choices": [
+      "cold",
+      "icy",
+      "chilly",
+      "boiling"
+     ],
+     "answer": 3,
+     "explain": "Freezing means very, very cold. Boiling means very, very hot."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-19-q10",
+     "topic": "accord-gn",
+     "q": "Choisis le bon mot : « les ___ chats »",
+     "choices": [
+      "petit",
+      "petits",
+      "petite",
+      "petites"
+     ],
+     "answer": 1,
+     "explain": "« Chats » est au masculin pluriel, alors l'adjectif prend un s : les petits chats."
+    },
+    {
+     "id": "2026-12-19-q11",
+     "topic": "homophones",
+     "q": "« ___ va glisser sur la colline. »",
+     "choices": [
+      "On",
+      "Ont",
+      "Hon",
+      "Oh"
+     ],
+     "answer": 0,
+     "explain": "On peut dire « Il va glisser », alors on écrit « On » sans t."
+    },
+    {
+     "id": "2026-12-19-q12",
+     "topic": "orthographe",
+     "q": "Quel mot est bien écrit ?",
+     "choices": [
+      "chocola",
+      "chokolat",
+      "chocolat",
+      "chocolas"
+     ],
+     "answer": 2,
+     "explain": "Le mot « chocolat » finit par un t qu'on n'entend pas, comme dans « chocolatée »."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Les vacances d'hiver arrivent ! Écris 3 ou 4 phrases sur ce que tu aimes faire pendant les vacances.",
+  "tips": "Commence chaque phrase par une majuscule et termine-la par un point.",
+  "minWords": 22
+ }
+}

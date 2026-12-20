@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-21",
+ "title": "Monday: trapezoids, hot chocolate & tuques",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-21-q1",
+     "topic": "geometry",
+     "q": "Review: How many pairs of parallel sides does a trapezoid have?",
+     "choices": [
+      "None",
+      "Exactly 1 pair",
+      "Exactly 2 pairs",
+      "4 pairs"
+     ],
+     "answer": 1,
+     "explain": "A trapezoid has exactly one pair of parallel sides. A rectangle or a square has 2 pairs."
+    },
+    {
+     "id": "2026-12-21-q2",
+     "topic": "mult-facts",
+     "q": "7 × 9 = ?",
+     "choices": [
+      "56",
+      "72",
+      "63",
+      "64"
+     ],
+     "answer": 2,
+     "explain": "7 × 9 = 63. Trick: 7 × 10 = 70, then take away one 7: 70 − 7 = 63."
+    },
+    {
+     "id": "2026-12-21-q3",
+     "topic": "rounding",
+     "q": "Round 14 562 to the nearest thousand.",
+     "choices": [
+      "14 000",
+      "14 600",
+      "15 000",
+      "10 000"
+     ],
+     "answer": 2,
+     "explain": "Look at the hundreds digit: 5. When it is 5 or more, round up: 15 000."
+    },
+    {
+     "id": "2026-12-21-q4",
+     "topic": "fractions",
+     "q": "Which fraction is the biggest?",
+     "choices": [
+      "1/4",
+      "3/4",
+      "2/4",
+      "0/4"
+     ],
+     "answer": 1,
+     "explain": "All the pieces are fourths, so the one with the most pieces wins: 3/4."
+    },
+    {
+     "id": "2026-12-21-q5",
+     "topic": "word-problem",
+     "q": "Review: Mom buys 3 juice boxes at $2 each and 1 bagel for $4. How much does she pay in all?",
+     "choices": [
+      "$9",
+      "$6",
+      "$7",
+      "$10"
+     ],
+     "answer": 3,
+     "explain": "3 juice boxes × $2 = $6. Then add the bagel: $6 + $4 = $10."
+    },
+    {
+     "id": "2026-12-21-q6",
+     "topic": "perimeter",
+     "q": "A square picture frame has sides of 7 cm. What is its perimeter?",
+     "choices": [
+      "28 cm",
+      "14 cm",
+      "49 cm",
+      "21 cm"
+     ],
+     "answer": 0,
+     "explain": "A square has 4 equal sides: 7 + 7 + 7 + 7 = 28 cm."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Lost Tuque\n\nOn Monday morning, Omar could not find his blue tuque. He looked under his bed and behind the couch, but it was not there. His little brother giggled and pointed at the dog's basket. Inside, the puppy was sleeping happily on the soft tuque. Omar laughed and decided to wear his old red hat instead.",
+   "questions": [
+    {
+     "id": "2026-12-21-q7",
+     "topic": "detail",
+     "q": "Where was the tuque?",
+     "choices": [
+      "Under the bed",
+      "In the dog's basket",
+      "Behind the couch",
+      "At school"
+     ],
+     "answer": 1,
+     "explain": "The story says the puppy was sleeping on the tuque inside the dog's basket."
+    },
+    {
+     "id": "2026-12-21-q8",
+     "topic": "inference",
+     "q": "Why did Omar's little brother giggle?",
+     "choices": [
+      "He was sad",
+      "He lost his own hat",
+      "He knew where the tuque was",
+      "The dog was barking"
+     ],
+     "answer": 2,
+     "explain": "He pointed at the basket because he already knew the puppy had the tuque. That is why he giggled."
+    },
+    {
+     "id": "2026-12-21-q9",
+     "topic": "spelling",
+     "q": "Which word is spelled correctly?",
+     "choices": [
+      "becuz",
+      "becaus",
+      "becose",
+      "because"
+     ],
+     "answer": 3,
+     "explain": "The correct spelling is 'because'. Tip: b-e-c-a-u-s-e."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-21-q10",
+     "topic": "conjugaison",
+     "q": "Révision : « Tu ___ tes amis à jouer dehors. » (inviter, au présent)",
+     "choices": [
+      "invite",
+      "invites",
+      "invitons",
+      "invitent"
+     ],
+     "answer": 1,
+     "explain": "Avec « tu », un verbe en -er se termine par -es : tu invites."
+    },
+    {
+     "id": "2026-12-21-q11",
+     "topic": "accord-gn",
+     "q": "Choisis le bon mot : « des mitaines ___ »",
+     "choices": [
+      "rouges",
+      "rouge",
+      "rougent",
+      "rougeais"
+     ],
+     "answer": 0,
+     "explain": "« mitaines » est au pluriel, alors l'adjectif prend un -s : des mitaines rouges."
+    },
+    {
+     "id": "2026-12-21-q12",
+     "topic": "accord-verbe",
+     "q": "« Mes amis ___ du chocolat chaud. »",
+     "choices": [
+      "bois",
+      "boit",
+      "buvons",
+      "boivent"
+     ],
+     "answer": 3,
+     "explain": "« Mes amis », c'est « ils ». Avec « ils », on écrit : ils boivent."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Le temps des Fêtes arrive ! Écris 3 ou 4 phrases pour décrire ton repas ou ta collation préférée et dire pourquoi tu l'aimes.",
+  "tips": "Utilise le mot « parce que ». Commence chaque phrase par une majuscule et termine-la par un point.",
+  "minWords": 22
+ }
+}

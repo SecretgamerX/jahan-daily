@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-22",
+ "title": "Tuesday: hockey time, gardens & the winter market",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-22-q1",
+     "topic": "time",
+     "q": "Review: Hockey practice starts at 5:40 p.m. and lasts 1 hour 30 minutes. When does it end?",
+     "choices": [
+      "6:70 p.m.",
+      "7:10 p.m.",
+      "6:10 p.m.",
+      "7:40 p.m."
+     ],
+     "answer": 1,
+     "explain": "Add 1 hour: 6:40. Then add 30 minutes: 6:40 + 20 min = 7:00, plus 10 more = 7:10 p.m."
+    },
+    {
+     "id": "2026-12-22-q2",
+     "topic": "mult-facts",
+     "q": "Review: 63 ÷ 9 = ?",
+     "choices": [
+      "6",
+      "8",
+      "9",
+      "7"
+     ],
+     "answer": 3,
+     "explain": "Think: 9 × 7 = 63, so 63 ÷ 9 = 7."
+    },
+    {
+     "id": "2026-12-22-q3",
+     "topic": "place-value",
+     "q": "In the number 47 815, what is the value of the digit 7?",
+     "choices": [
+      "70",
+      "700",
+      "7 000",
+      "70 000"
+     ],
+     "answer": 2,
+     "explain": "The 7 is in the thousands place, so it is worth 7 000."
+    },
+    {
+     "id": "2026-12-22-q4",
+     "topic": "decimals",
+     "q": "Which number means 3 tenths?",
+     "choices": [
+      "0.3",
+      "3.0",
+      "0.03",
+      "30"
+     ],
+     "answer": 0,
+     "explain": "The first digit after the decimal point is the tenths place: 0.3 is 3 tenths."
+    },
+    {
+     "id": "2026-12-22-q5",
+     "topic": "area",
+     "q": "A rectangular garden is 6 m long and 4 m wide. What is its area?",
+     "choices": [
+      "20 square metres",
+      "10 square metres",
+      "12 square metres",
+      "24 square metres"
+     ],
+     "answer": 3,
+     "explain": "Area = length × width: 6 × 4 = 24 square metres. (20 would be the perimeter!)"
+    },
+    {
+     "id": "2026-12-22-q6",
+     "topic": "word-problem",
+     "q": "There are 3 packs with 24 crackers in each. The family eats 20. How many crackers are left?",
+     "choices": [
+      "44",
+      "52",
+      "62",
+      "72"
+     ],
+     "answer": 1,
+     "explain": "First 3 × 24 = 72 crackers. Then 72 − 20 = 52 crackers left."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Winter Market\n\nEvery December, Lina and her grandpa visit the winter market downtown. The stalls are decorated with bright lights and smell of maple taffy. Grandpa always buys a jar of honey from the same friendly beekeeper. This year, Lina saved her allowance to buy him a surprise: a small wooden bird. When she gave it to him, Grandpa smiled so wide that his cheeks turned pink.",
+   "questions": [
+    {
+     "id": "2026-12-22-q7",
+     "topic": "main-idea",
+     "q": "What is this story mostly about?",
+     "choices": [
+      "How to make maple taffy",
+      "A beekeeper who sells honey",
+      "Lina's visit to the market and her gift for Grandpa",
+      "Why the lights are bright"
+     ],
+     "answer": 2,
+     "explain": "Most sentences tell about Lina and Grandpa at the market and the surprise she bought him."
+    },
+    {
+     "id": "2026-12-22-q8",
+     "topic": "inference",
+     "q": "How did Grandpa feel about his gift?",
+     "choices": [
+      "Angry",
+      "Bored",
+      "Scared",
+      "Very happy"
+     ],
+     "answer": 3,
+     "explain": "He smiled so wide that his cheeks turned pink. That shows he was very happy."
+    },
+    {
+     "id": "2026-12-22-q9",
+     "topic": "grammar",
+     "q": "Which sentence is correct?",
+     "choices": [
+      "Me and Grandpa goes to the market.",
+      "Grandpa and I go to the market.",
+      "Grandpa and me goes to the market.",
+      "I and Grandpa goes to the market."
+     ],
+     "answer": 1,
+     "explain": "Say the other person first, then 'I': Grandpa and I. Two people use 'go', not 'goes'."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-22-q10",
+     "topic": "futur-proche",
+     "q": "« Demain, mes amis ___ patiner. »",
+     "choices": [
+      "va",
+      "vont",
+      "allons",
+      "vas"
+     ],
+     "answer": 1,
+     "explain": "« Mes amis », c'est « ils ». Au futur proche : ils vont patiner."
+    },
+    {
+     "id": "2026-12-22-q11",
+     "topic": "classes-de-mots",
+     "q": "Dans la phrase « Le gros chien jappe fort. », quel mot est un nom ?",
+     "choices": [
+      "gros",
+      "jappe",
+      "chien",
+      "fort"
+     ],
+     "answer": 2,
+     "explain": "Un nom désigne une personne, un animal ou une chose : « chien » est un nom. « gros » est un adjectif et « jappe » est un verbe."
+    },
+    {
+     "id": "2026-12-22-q12",
+     "topic": "passe-compose",
+     "q": "« Hier, Jahan ___ allé au cinéma. »",
+     "choices": [
+      "est",
+      "a",
+      "et",
+      "ai"
+     ],
+     "answer": 0,
+     "explain": "Avec le verbe aller, le passé composé se fait avec être : il est allé."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Winter break is almost here! Write 3 or 4 sentences about a gift you would like to give to someone in your family. What is it, and why would they like it?",
+  "tips": "Use the word 'because'. Start each sentence with a capital letter and end it with a period.",
+  "minWords": 22
+ }
+}

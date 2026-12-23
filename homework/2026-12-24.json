@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-24",
+ "title": "Thursday: cookies, blankets & kind neighbours",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-24-q1",
+     "topic": "decimals",
+     "q": "Review: Which decimal shows 7 tenths?",
+     "choices": [
+      "7.0",
+      "0.7",
+      "0.07",
+      "70"
+     ],
+     "answer": 1,
+     "explain": "Tenths are the first digit after the decimal point. 7 tenths is written 0.7."
+    },
+    {
+     "id": "2026-12-24-q2",
+     "topic": "area",
+     "q": "Review: A rectangular blanket is 5 m long and 3 m wide. What is its area?",
+     "choices": [
+      "8 square metres",
+      "16 square metres",
+      "10 square metres",
+      "15 square metres"
+     ],
+     "answer": 3,
+     "explain": "Area = length × width, so 5 × 3 = 15 square metres. (16 m would be the perimeter, the distance around.)"
+    },
+    {
+     "id": "2026-12-24-q3",
+     "topic": "division",
+     "q": "92 ÷ 4 = ?",
+     "choices": [
+      "23",
+      "22",
+      "24",
+      "32"
+     ],
+     "answer": 0,
+     "explain": "Split 92 into 80 + 12. 80 ÷ 4 = 20 and 12 ÷ 4 = 3. Then 20 + 3 = 23."
+    },
+    {
+     "id": "2026-12-24-q4",
+     "topic": "time",
+     "q": "It is 4:50 p.m. What time will it be in 25 minutes?",
+     "choices": [
+      "5:25 p.m.",
+      "5:05 p.m.",
+      "5:15 p.m.",
+      "4:75 p.m."
+     ],
+     "answer": 2,
+     "explain": "10 minutes takes you to 5:00. You still need 15 more minutes, so it will be 5:15 p.m."
+    },
+    {
+     "id": "2026-12-24-q5",
+     "topic": "rounding",
+     "q": "Round 38 476 to the nearest ten thousand.",
+     "choices": [
+      "30 000",
+      "38 000",
+      "39 000",
+      "40 000"
+     ],
+     "answer": 3,
+     "explain": "Look at the thousands digit: 8. It is 5 or more, so round up. 38 476 becomes 40 000."
+    },
+    {
+     "id": "2026-12-24-q6",
+     "topic": "word-problem",
+     "q": "Jahan has $10. He buys 2 small gifts that cost $3.25 each. How much money is left?",
+     "choices": [
+      "$6.50",
+      "$3.50",
+      "$4.50",
+      "$3.75"
+     ],
+     "answer": 1,
+     "explain": "2 gifts cost $3.25 + $3.25 = $6.50. Then $10.00 − $6.50 = $3.50."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Cookie Delivery\n\nOn the last day before the holidays, Lily and her dad baked three dozen ginger cookies. They put them in small paper bags tied with red string. Then they walked down their street and left a bag at each neighbour's door. Mrs. Gagnon, who lives alone, opened her door and smiled so widely that her eyes crinkled. On the walk home, Lily said her cheeks were frozen but her heart felt warm.",
+   "questions": [
+    {
+     "id": "2026-12-24-q7",
+     "topic": "inference",
+     "q": "What does Lily mean when she says her heart felt warm?",
+     "choices": [
+      "She was wearing a warm coat",
+      "She had a fever",
+      "She felt happy about sharing",
+      "She ate too many cookies"
+     ],
+     "answer": 2,
+     "explain": "Her cheeks were cold, but she felt good inside because she made her neighbours happy."
+    },
+    {
+     "id": "2026-12-24-q8",
+     "topic": "detail",
+     "q": "How did Lily and her dad close the paper bags?",
+     "choices": [
+      "With red string",
+      "With tape",
+      "With stickers",
+      "With glue"
+     ],
+     "answer": 0,
+     "explain": "The story says the bags were 'tied with red string.'"
+    },
+    {
+     "id": "2026-12-24-q9",
+     "topic": "homophones-en",
+     "q": "Which word completes the sentence? '___ going to bake more cookies tomorrow.'",
+     "choices": [
+      "Their",
+      "There",
+      "Thier",
+      "They're"
+     ],
+     "answer": 3,
+     "explain": "They're is short for 'they are': They are going to bake more cookies tomorrow."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-24-q10",
+     "topic": "homophones",
+     "q": "« Lily ___ donné des biscuits ___ sa voisine. »",
+     "choices": [
+      "à … a",
+      "a … à",
+      "a … a",
+      "à … à"
+     ],
+     "answer": 1,
+     "explain": "Le premier mot peut être remplacé par « avait » : on écrit « a ». Le deuxième ne peut pas, alors on écrit « à »."
+    },
+    {
+     "id": "2026-12-24-q11",
+     "topic": "passe-compose",
+     "q": "« Hier soir, nous ___ décoré le sapin. » (passé composé)",
+     "choices": [
+      "a",
+      "ont",
+      "avons",
+      "avez"
+     ],
+     "answer": 2,
+     "explain": "Avec « nous », le verbe avoir devient « avons » : nous avons décoré."
+    },
+    {
+     "id": "2026-12-24-q12",
+     "topic": "accord-verbe",
+     "q": "« Les enfants ___ leurs cadeaux. » (ouvrir, au présent)",
+     "choices": [
+      "ouvrent",
+      "ouvre",
+      "ouvres",
+      "ouvrez"
+     ],
+     "answer": 0,
+     "explain": "« Les enfants », c'est « ils ». Avec « ils », le verbe se termine par -ent : ils ouvrent."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "The holidays are a great time to be kind! Write 3 or 4 sentences about something nice you could do for someone. Who would you help, and how?",
+  "tips": "Start with who you would help. Use words like 'first', 'then' and 'because'. Begin each sentence with a capital letter and end it with a period.",
+  "minWords": 22
+ }
+}

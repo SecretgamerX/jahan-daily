@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-27",
+ "title": "Sunday: snow fort day",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-27-q1",
+     "topic": "time",
+     "q": "Review: The skating rink opens at 1:25 p.m. and closes at 3:10 p.m. How long is it open?",
+     "choices": ["2 h 15 min", "1 h 45 min", "1 h 15 min", "2 h 45 min"],
+     "answer": 1,
+     "explain": "From 1:25 to 2:25 is 1 hour. From 2:25 to 3:10 is 35 + 10 = 45 minutes. So it is open 1 h 45 min."
+    },
+    {
+     "id": "2026-12-27-q2",
+     "topic": "mult-facts",
+     "q": "Review: 72 ÷ 8 = ?",
+     "choices": ["8", "7", "6", "9"],
+     "answer": 3,
+     "explain": "Think of the times table: 8 × 9 = 72, so 72 ÷ 8 = 9."
+    },
+    {
+     "id": "2026-12-27-q3",
+     "topic": "rounding",
+     "q": "Round 47 382 to the nearest thousand.",
+     "choices": ["47 000", "48 000", "47 400", "50 000"],
+     "answer": 0,
+     "explain": "Look at the hundreds digit: 3. It is less than 5, so we keep 47 and round down to 47 000."
+    },
+    {
+     "id": "2026-12-27-q4",
+     "topic": "multiplication",
+     "q": "23 × 4 = ?",
+     "choices": ["82", "92", "27", "96"],
+     "answer": 1,
+     "explain": "Split it: 20 × 4 = 80 and 3 × 4 = 12. Then 80 + 12 = 92."
+    },
+    {
+     "id": "2026-12-27-q5",
+     "topic": "geometry",
+     "q": "How many right angles does a square have?",
+     "choices": ["2", "3", "4", "0"],
+     "answer": 2,
+     "explain": "A square has 4 corners, and every corner is a right angle, like the corner of a sheet of paper."
+    },
+    {
+     "id": "2026-12-27-q6",
+     "topic": "word-problem",
+     "q": "Jahan and 3 friends share 36 hockey cards equally. How many cards does each kid get?",
+     "choices": ["12", "9", "8", "32"],
+     "answer": 1,
+     "explain": "Jahan + 3 friends = 4 kids. 36 ÷ 4 = 9, so each kid gets 9 cards."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Snow Fort\n\nSam and his grandpa spent Sunday morning building a snow fort in the backyard. First, they packed snow into a bucket to make big bricks. Grandpa stacked the bricks while Sam smoothed the walls with his mittens. When the fort was finished, they crawled inside with a thermos of hot cocoa. Sam said it was the coziest place in the whole neighbourhood.",
+   "questions": [
+    {
+     "id": "2026-12-27-q7",
+     "topic": "main-idea",
+     "q": "What is the story mostly about?",
+     "choices": [
+      "Sam drinking hot cocoa in the kitchen",
+      "Sam losing his mittens",
+      "Grandpa shovelling the driveway",
+      "Sam and Grandpa building a snow fort"
+     ],
+     "answer": 3,
+     "explain": "Almost every sentence tells about building the snow fort together, so that is the main idea."
+    },
+    {
+     "id": "2026-12-27-q8",
+     "topic": "vocabulary",
+     "q": "In the story, 'coziest' means the most…",
+     "choices": ["warm and comfortable", "cold and wet", "big and noisy", "dark and scary"],
+     "answer": 0,
+     "explain": "Cozy means warm and comfortable. Sitting inside with hot cocoa felt cozy to Sam."
+    },
+    {
+     "id": "2026-12-27-q9",
+     "topic": "spelling",
+     "q": "Which word is spelled correctly?",
+     "choices": ["freind", "becuz", "morning", "nieghbour"],
+     "answer": 2,
+     "explain": "'Morning' is correct. The others should be friend, because and neighbour."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-27-q10",
+     "topic": "homophones",
+     "q": "« Jahan range ___ casque de hockey. »",
+     "choices": ["sont", "ont", "son", "on"],
+     "answer": 2,
+     "explain": "On peut dire « mon casque » à la place, alors on écrit « son » (le casque à lui)."
+    },
+    {
+     "id": "2026-12-27-q11",
+     "topic": "passe-compose",
+     "q": "« Hier, nous ___ un bonhomme de neige. » (faire, passé composé)",
+     "choices": ["avons fait", "sommes fait", "avons faire", "faisons"],
+     "answer": 0,
+     "explain": "Au passé composé, on met avoir au présent + le participe passé : nous avons fait."
+    },
+    {
+     "id": "2026-12-27-q12",
+     "topic": "accord-gn",
+     "q": "Choisis le groupe du nom bien accordé :",
+     "choices": ["des tuques rouge", "une tuque rouges", "des tuque rouges", "des tuques rouges"],
+     "answer": 3,
+     "explain": "« des » veut dire plusieurs : le nom et l'adjectif prennent un s. Des tuques rouges."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Dimanche, c'est un jour pour se reposer ! Écris 3 ou 4 phrases pour raconter ta journée parfaite en famille. Que ferais-tu le matin, l'après-midi et le soir ?",
+  "tips": "Commence par « Le matin, je… ». Utilise « ensuite » et « enfin » pour relier tes phrases. N'oublie pas la majuscule au début et le point à la fin.",
+  "minWords": 22
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-28",
+ "title": "Monday: library books, buses & loonies",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-28-q1",
+     "topic": "place-value",
+     "q": "Review: Which number is 30 000 + 500 + 8?",
+     "choices": ["30 058", "30 508", "35 008", "3 508"],
+     "answer": 1,
+     "explain": "3 ten thousands, 0 thousands, 5 hundreds, 0 tens and 8 ones: 30 508. Put a 0 in each empty place."
+    },
+    {
+     "id": "2026-12-28-q2",
+     "topic": "division",
+     "q": "96 ÷ 4 = ?",
+     "choices": ["22", "26", "34", "24"],
+     "answer": 3,
+     "explain": "Split 96 into 80 + 16. 80 ÷ 4 = 20 and 16 ÷ 4 = 4. Then 20 + 4 = 24."
+    },
+    {
+     "id": "2026-12-28-q3",
+     "topic": "fractions",
+     "q": "Which fraction is the same as 3/6?",
+     "choices": ["1/2", "1/3", "2/3", "3/4"],
+     "answer": 0,
+     "explain": "3 is half of 6, so 3 out of 6 equal parts is the same as one half: 1/2."
+    },
+    {
+     "id": "2026-12-28-q4",
+     "topic": "money",
+     "q": "Jahan has 3 loonies, 2 quarters and 1 dime. How much money does he have?",
+     "choices": ["$3.35", "$3.50", "$3.60", "$6.30"],
+     "answer": 2,
+     "explain": "3 loonies = $3.00, 2 quarters = $0.50, 1 dime = $0.10. $3.00 + $0.50 + $0.10 = $3.60."
+    },
+    {
+     "id": "2026-12-28-q5",
+     "topic": "time",
+     "q": "How many minutes are in 2 hours and 15 minutes?",
+     "choices": ["215", "120", "115", "135"],
+     "answer": 3,
+     "explain": "1 hour = 60 minutes, so 2 hours = 120 minutes. 120 + 15 = 135 minutes."
+    },
+    {
+     "id": "2026-12-28-q6",
+     "topic": "word-problem",
+     "q": "A school bus has 4 rows of 12 seats. 39 kids sit down. How many seats are empty?",
+     "choices": ["9", "11", "8", "51"],
+     "answer": 0,
+     "explain": "First find all the seats: 4 × 12 = 48. Then take away the kids: 48 − 39 = 9 empty seats."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Lost Library Book\n\nOn Monday morning, Priya could not find her library book anywhere. She looked under her bed, inside her backpack and behind the couch. Her little brother Nico said he had seen a book with a blue cover in the kitchen. Priya ran to the kitchen and found the book next to the fruit bowl, a little sticky from Nico's breakfast. She wiped the cover carefully and put it in her backpack right away.",
+   "questions": [
+    {
+     "id": "2026-12-28-q7",
+     "topic": "detail",
+     "q": "Where did Priya finally find her book?",
+     "choices": ["under her bed", "in the kitchen", "in her backpack", "behind the couch"],
+     "answer": 1,
+     "explain": "The story says she found the book next to the fruit bowl in the kitchen."
+    },
+    {
+     "id": "2026-12-28-q8",
+     "topic": "inference",
+     "q": "Why was the book a little sticky?",
+     "choices": [
+      "It was raining outside",
+      "Priya spilled glue on it",
+      "Nico had it near his breakfast",
+      "The library gave it that way"
+     ],
+     "answer": 2,
+     "explain": "The story says it was sticky 'from Nico's breakfast', so Nico must have had it while he was eating."
+    },
+    {
+     "id": "2026-12-28-q9",
+     "topic": "grammar",
+     "q": "Which sentence is written correctly?",
+     "choices": [
+      "Me and Nico is playing.",
+      "Nico and me is playing.",
+      "I and Nico am playing.",
+      "Nico and I are playing."
+     ],
+     "answer": 3,
+     "explain": "We name the other person first and use 'I'. Two people take 'are': Nico and I are playing."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-28-q10",
+     "topic": "conjugaison",
+     "q": "Révision : « Tu ___ la neige. » (aimer, au présent)",
+     "choices": ["aimes", "aime", "aimez", "aiment"],
+     "answer": 0,
+     "explain": "Avec « tu », le verbe en -er se termine par -s : tu aimes."
+    },
+    {
+     "id": "2026-12-28-q11",
+     "topic": "homophones",
+     "q": "« Le ciel ___ gris ___ il fait froid. »",
+     "choices": ["et / est", "est / est", "est / et", "et / et"],
+     "answer": 2,
+     "explain": "On peut dire « Le ciel était gris », alors on écrit « est ». On peut dire « et puis il fait froid », alors on écrit « et »."
+    },
+    {
+     "id": "2026-12-28-q12",
+     "topic": "classes-de-mots",
+     "q": "Dans la phrase « Nous patinons sur le lac gelé. », quel mot est un déterminant ?",
+     "choices": ["patinons", "le", "lac", "gelé"],
+     "answer": 1,
+     "explain": "Le déterminant est le petit mot devant le nom : « le » lac. « Patinons » est un verbe, « lac » un nom et « gelé » un adjectif."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Monday is the start of a new week! Write 3 or 4 sentences about one thing you want to learn or get better at this week. How will you practise it?",
+  "tips": "Start with 'This week, I want to…'. Use 'first' and 'then' to explain how you will practise. Remember a capital letter at the start and a period at the end.",
+  "minWords": 22
+ }
+}

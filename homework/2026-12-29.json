@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-29",
+ "title": "Tuesday: skating rinks, muffins & snowy streets",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-29-q1",
+     "topic": "time",
+     "q": "Review: Skating starts at 2:50 p.m. and lasts 1 hour 20 minutes. When does it end?",
+     "choices": ["3:70 p.m.", "4:00 p.m.", "4:10 p.m.", "3:10 p.m."],
+     "answer": 2,
+     "explain": "Add the hour first: 2:50 + 1 hour = 3:50. Then add 20 minutes: 3:50 + 10 minutes = 4:00, and 10 more = 4:10 p.m."
+    },
+    {
+     "id": "2026-12-29-q2",
+     "topic": "area",
+     "q": "Review: A rectangular rug is 7 m long and 3 m wide. What is its area?",
+     "choices": ["21 square metres", "20 square metres", "10 square metres", "24 square metres"],
+     "answer": 0,
+     "explain": "Area of a rectangle = length × width. 7 × 3 = 21, so the area is 21 square metres. (Adding the sides would give the perimeter, not the area.)"
+    },
+    {
+     "id": "2026-12-29-q3",
+     "topic": "multiplication",
+     "q": "What is 23 × 4?",
+     "choices": ["82", "86", "96", "92"],
+     "answer": 3,
+     "explain": "Split 23 into 20 + 3. 20 × 4 = 80 and 3 × 4 = 12. Then 80 + 12 = 92."
+    },
+    {
+     "id": "2026-12-29-q4",
+     "topic": "place-value",
+     "q": "In the number 64 213, what is the value of the 4?",
+     "choices": ["40", "4 000", "400", "40 000"],
+     "answer": 1,
+     "explain": "Read the places from the right: 3 ones, 1 ten, 2 hundreds, 4 thousands. So the 4 is worth 4 000."
+    },
+    {
+     "id": "2026-12-29-q5",
+     "topic": "patterns",
+     "q": "What comes next? 5, 12, 19, 26, ___",
+     "choices": ["31", "32", "33", "34"],
+     "answer": 2,
+     "explain": "Each number is 7 more than the one before: 5 + 7 = 12, 12 + 7 = 19, 19 + 7 = 26, so 26 + 7 = 33."
+    },
+    {
+     "id": "2026-12-29-q6",
+     "topic": "word-problem",
+     "q": "Mom bakes 36 muffins. She puts them in boxes of 6. Then 2 boxes are given to the neighbours. How many boxes are left?",
+     "choices": ["4", "6", "8", "3"],
+     "answer": 0,
+     "explain": "First find the boxes: 36 ÷ 6 = 6 boxes. Then take away the ones given away: 6 − 2 = 4 boxes left."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Snowy Street\n\nAfter the big storm, the whole street was covered in deep snow. Mr. Tremblay, who is eighty years old, stood at his door looking at his buried driveway. Sam and his sister grabbed their shovels and walked over without being asked. It took them almost an hour, but they cleared a path all the way to the sidewalk. Mr. Tremblay smiled and gave them each a warm cup of hot chocolate.",
+   "questions": [
+    {
+     "id": "2026-12-29-q7",
+     "topic": "main-idea",
+     "q": "What is this story mostly about?",
+     "choices": [
+      "How to make hot chocolate",
+      "Two kids helping a neighbour after a storm",
+      "Why storms happen in winter",
+      "Mr. Tremblay's birthday party"
+     ],
+     "answer": 1,
+     "explain": "Most of the sentences tell how Sam and his sister shovelled Mr. Tremblay's driveway after the storm."
+    },
+    {
+     "id": "2026-12-29-q8",
+     "topic": "vocabulary",
+     "q": "In the story, the driveway was \"buried.\" What does \"buried\" mean here?",
+     "choices": [
+      "painted white",
+      "very slippery",
+      "broken into pieces",
+      "completely covered up"
+     ],
+     "answer": 3,
+     "explain": "The deep snow covered the whole driveway, so you could not see it. That is what \"buried\" means here."
+    },
+    {
+     "id": "2026-12-29-q9",
+     "topic": "punctuation",
+     "q": "Which sentence uses commas correctly?",
+     "choices": [
+      "We need shovels boots, and mittens.",
+      "We need, shovels boots and mittens.",
+      "We need shovels, boots and mittens.",
+      "We need shovels boots and, mittens."
+     ],
+     "answer": 2,
+     "explain": "In a list, put a comma between the items: shovels, boots and mittens."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-29-q10",
+     "topic": "homophones",
+     "q": "« Les enfants ___ mis leurs tuques parce qu'___ va jouer dehors. »",
+     "choices": ["ont / on", "on / ont", "ont / ont", "on / on"],
+     "answer": 0,
+     "explain": "On peut dire « Les enfants avaient mis », alors on écrit « ont ». On peut dire « il va jouer », alors on écrit « on »."
+    },
+    {
+     "id": "2026-12-29-q11",
+     "topic": "passe-compose",
+     "q": "« Hier, nous ___ un bonhomme de neige. » (faire, au passé composé)",
+     "choices": ["avons fait", "sommes fait", "avons faire", "avez fait"],
+     "answer": 0,
+     "explain": "« Faire » se conjugue avec « avoir ». Avec « nous », on dit « avons », puis le participe passé « fait » : nous avons fait."
+    },
+    {
+     "id": "2026-12-29-q12",
+     "topic": "accord-gn",
+     "q": "Quel groupe du nom est bien accordé ?",
+     "choices": [
+      "des mitaine chaudes",
+      "des mitaines chaude",
+      "un mitaines chaudes",
+      "des mitaines chaudes"
+     ],
+     "answer": 3,
+     "explain": "« Des » est au pluriel et « mitaine » est féminin. Le nom et l'adjectif prennent donc un -s : des mitaines chaudes."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Imagine que tu aides un voisin pendant l'hiver. Écris 3 ou 4 phrases pour raconter ce que tu fais et comment tu te sens après.",
+  "tips": "Commence par « Pendant l'hiver, j'aide… ». Utilise « d'abord » et « ensuite ». N'oublie pas la majuscule au début et le point à la fin.",
+  "minWords": 22
+ }
+}

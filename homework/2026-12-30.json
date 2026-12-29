@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-30",
+ "title": "Wednesday: sledding hills, pancakes & a lost mitten",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-30-q1",
+     "topic": "decimals",
+     "q": "Review: 1.5 + 2.3 = ?",
+     "choices": ["3.8", "3.2", "4.8", "38"],
+     "answer": 0,
+     "explain": "Add the tenths first: 5 tenths + 3 tenths = 8 tenths. Then add the ones: 1 + 2 = 3. So the answer is 3.8."
+    },
+    {
+     "id": "2026-12-30-q2",
+     "topic": "mult-facts",
+     "q": "Review: 9 × 8 = ?",
+     "choices": ["63", "81", "72", "64"],
+     "answer": 2,
+     "explain": "A trick: 10 × 8 = 80, then take away one 8: 80 − 8 = 72."
+    },
+    {
+     "id": "2026-12-30-q3",
+     "topic": "division",
+     "q": "84 ÷ 3 = ?",
+     "choices": ["24", "26", "32", "28"],
+     "answer": 3,
+     "explain": "Split 84 into 60 + 24. 60 ÷ 3 = 20 and 24 ÷ 3 = 8. Then 20 + 8 = 28."
+    },
+    {
+     "id": "2026-12-30-q4",
+     "topic": "rounding",
+     "q": "Round 26 749 to the nearest hundred.",
+     "choices": ["26 800", "26 700", "27 000", "26 750"],
+     "answer": 1,
+     "explain": "Look at the hundreds: 26 7__. The tens digit is 4, which is less than 5, so we round down to 26 700."
+    },
+    {
+     "id": "2026-12-30-q5",
+     "topic": "perimeter",
+     "q": "A square skating rink has sides of 12 m. What is its perimeter?",
+     "choices": ["24 m", "144 m", "48 m", "36 m"],
+     "answer": 2,
+     "explain": "A square has 4 equal sides. 12 + 12 + 12 + 12 = 48, or 4 × 12 = 48 m."
+    },
+    {
+     "id": "2026-12-30-q6",
+     "topic": "word-problem",
+     "q": "Dad makes 5 pancakes for each person. There are 4 people at breakfast. They eat all but 3 pancakes. How many pancakes did they eat?",
+     "choices": ["17", "20", "23", "12"],
+     "answer": 0,
+     "explain": "First find all the pancakes: 5 × 4 = 20. Then take away the 3 left over: 20 − 3 = 17 pancakes eaten."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Lost Mitten\n\nAt the end of a long morning of sledding, Zoe noticed that one of her red mittens was gone. Her hand was cold and pink. She and her friend Ben walked slowly back up the hill, looking carefully at every bump in the snow. Near the top, Ben spotted a tiny red dot poking out of a snowbank. Zoe pulled out her mitten, shook off the snow and laughed with relief.",
+   "questions": [
+    {
+     "id": "2026-12-30-q7",
+     "topic": "detail",
+     "q": "Where did Ben find the mitten?",
+     "choices": [
+      "At the bottom of the hill",
+      "Inside Zoe's coat pocket",
+      "In a snowbank near the top of the hill",
+      "On the sled"
+     ],
+     "answer": 2,
+     "explain": "The story says Ben saw a red dot poking out of a snowbank near the top of the hill."
+    },
+    {
+     "id": "2026-12-30-q8",
+     "topic": "inference",
+     "q": "Why did Zoe laugh at the end?",
+     "choices": [
+      "Ben told a funny joke.",
+      "She was happy and relieved to find her mitten.",
+      "She fell in the snow.",
+      "Her hand was still cold."
+     ],
+     "answer": 1,
+     "explain": "The story says she laughed \"with relief.\" She was worried, and now she felt better because the mitten was found."
+    },
+    {
+     "id": "2026-12-30-q9",
+     "topic": "synonyms",
+     "q": "Which word means the same as 'tiny'?",
+     "choices": ["huge", "bright", "fast", "very small"],
+     "answer": 3,
+     "explain": "'Tiny' means very small, like the little red dot Ben saw in the snow."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-30-q10",
+     "topic": "homophones",
+     "q": "« Mes bottes ___ mouillées et ___ manteau aussi. »",
+     "choices": ["son / sont", "sont / son", "sont / sont", "son / son"],
+     "answer": 1,
+     "explain": "On peut dire « Mes bottes étaient mouillées », alors on écrit « sont ». On peut dire « mon manteau », alors on écrit « son »."
+    },
+    {
+     "id": "2026-12-30-q11",
+     "topic": "futur-proche",
+     "q": "« Ce soir, Zoé et Ben ___ manger des crêpes. » (futur proche)",
+     "choices": ["va", "allez", "vont", "allons"],
+     "answer": 2,
+     "explain": "« Zoé et Ben », c'est « ils ». Avec « ils », le verbe aller devient « vont » : ils vont manger."
+    },
+    {
+     "id": "2026-12-30-q12",
+     "topic": "accord-verbe",
+     "q": "Quelle phrase est bien écrite ?",
+     "choices": [
+      "Les enfants glissent sur la colline.",
+      "Les enfants glisse sur la colline.",
+      "Les enfants glisses sur la colline.",
+      "Les enfant glissent sur la colline."
+     ],
+     "answer": 0,
+     "explain": "« Les enfants », c'est « ils ». Avec « ils », le verbe au présent finit par -ent : ils glissent. Et « enfants » prend un -s au pluriel."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Have you ever lost something and then found it? Write 3 or 4 sentences about what you lost, where you looked, and how you felt when you found it.",
+  "tips": "Start with \"One time, I lost…\". Use words like \"first\", \"then\" and \"finally\". Remember a capital letter at the start and a period at the end.",
+  "minWords": 22
+ }
+}

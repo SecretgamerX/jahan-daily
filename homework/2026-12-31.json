@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-31",
+ "title": "Thursday: countdowns, party hats & a wish jar",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2026-12-31-q1",
+     "topic": "word-problem",
+     "q": "Review: There are 4 bags with 15 balloons in each. 8 balloons pop. How many balloons are left?",
+     "choices": [
+      "68",
+      "52",
+      "60",
+      "45"
+     ],
+     "answer": 1,
+     "explain": "First find all the balloons: 4 × 15 = 60. Then take away the 8 that popped: 60 − 8 = 52 balloons."
+    },
+    {
+     "id": "2026-12-31-q2",
+     "topic": "measurement",
+     "q": "Review: How many metres are in 1 kilometre?",
+     "choices": [
+      "10",
+      "100",
+      "60",
+      "1 000"
+     ],
+     "answer": 3,
+     "explain": "'Kilo' means one thousand, so 1 kilometre = 1 000 metres."
+    },
+    {
+     "id": "2026-12-31-q3",
+     "topic": "mult-facts",
+     "q": "9 × 6 = ?",
+     "choices": [
+      "54",
+      "56",
+      "48",
+      "63"
+     ],
+     "answer": 0,
+     "explain": "A trick: 10 × 6 = 60, then take away one 6: 60 − 6 = 54."
+    },
+    {
+     "id": "2026-12-31-q4",
+     "topic": "decimals",
+     "q": "Which decimal is the biggest?",
+     "choices": [
+      "0.3",
+      "0.25",
+      "0.7",
+      "0.09"
+     ],
+     "answer": 2,
+     "explain": "Compare the tenths digit first: 0.7 has 7 tenths, which is more than 3, 2 or 0 tenths. So 0.7 is the biggest."
+    },
+    {
+     "id": "2026-12-31-q5",
+     "topic": "time",
+     "q": "The fireworks start at 11:45 p.m. How many minutes is that before midnight?",
+     "choices": [
+      "45",
+      "15",
+      "25",
+      "5"
+     ],
+     "answer": 1,
+     "explain": "Midnight is 12:00. From 11:45 to 12:00 is 15 minutes."
+    },
+    {
+     "id": "2026-12-31-q6",
+     "topic": "money",
+     "q": "Jahan buys a party hat for $1.25 and a noisemaker for $2.50. How much does he spend?",
+     "choices": [
+      "$3.25",
+      "$4.75",
+      "$3.50",
+      "$3.75"
+     ],
+     "answer": 3,
+     "explain": "Add the dollars: 1 + 2 = 3. Add the cents: 25 + 50 = 75. Together that is $3.75."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "Countdown Night\n\nOn New Year's Eve, Sam's family wrote wishes for the new year on small strips of paper. Sam wished to learn how to skate backwards. His sister Ana wished to read twenty books. They folded the papers and dropped them into an empty glass jar. Just before midnight, everyone shouted, \"Ten, nine, eight...\" and Sam could barely stand still. Next December, they will open the jar together.",
+   "questions": [
+    {
+     "id": "2026-12-31-q7",
+     "topic": "detail",
+     "q": "Where did the family put their wishes?",
+     "choices": [
+      "In a glass jar",
+      "Under the couch",
+      "In a shoe box",
+      "In Sam's backpack"
+     ],
+     "answer": 0,
+     "explain": "The story says they dropped the folded papers into an empty glass jar."
+    },
+    {
+     "id": "2026-12-31-q8",
+     "topic": "inference",
+     "q": "Why do you think the family will open the jar next December?",
+     "choices": [
+      "To throw the papers away",
+      "To find more paper",
+      "To see if their wishes came true",
+      "To get a snack"
+     ],
+     "answer": 2,
+     "explain": "The wishes are for the new year. At the end of the year, they can read them and see what came true."
+    },
+    {
+     "id": "2026-12-31-q9",
+     "topic": "vocabulary",
+     "q": "In the story, Sam could 'barely' stand still. 'Barely' means…",
+     "choices": [
+      "very well",
+      "quickly",
+      "loudly",
+      "almost not"
+     ],
+     "answer": 3,
+     "explain": "'Barely' means almost not. Sam was so excited that he could almost not stay still."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2026-12-31-q10",
+     "topic": "homophones",
+     "q": "« Ce soir, ___ va compter jusqu'à minuit. »",
+     "choices": [
+      "ont",
+      "on",
+      "son",
+      "sont"
+     ],
+     "answer": 1,
+     "explain": "On peut dire « il va compter », alors on écrit « on ». « Ont » vient du verbe avoir : on peut dire « avaient »."
+    },
+    {
+     "id": "2026-12-31-q11",
+     "topic": "conjugaison",
+     "q": "« Nous ___ notre dessin. » (finir, au présent)",
+     "choices": [
+      "finissons",
+      "finissez",
+      "finis",
+      "finissent"
+     ],
+     "answer": 0,
+     "explain": "Avec « nous », le verbe finir au présent devient « finissons » : nous finissons."
+    },
+    {
+     "id": "2026-12-31-q12",
+     "topic": "orthographe",
+     "q": "Quel mot est bien écrit ?",
+     "choices": [
+      "anné",
+      "annéé",
+      "année",
+      "anée"
+     ],
+     "answer": 2,
+     "explain": "« Année » s'écrit avec deux n et finit par -ée : une bonne année !"
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Demain, c'est une nouvelle année ! Écris 3 ou 4 phrases sur une chose que tu veux apprendre ou faire en 2027, et explique pourquoi.",
+  "tips": "Commence par « En 2027, je veux… ». Utilise « parce que » pour expliquer. N'oublie pas la majuscule au début et le point à la fin.",
+  "minWords": 22
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "date": "2027-01-01",
+ "title": "Friday: a fresh calendar, sleds & big numbers",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2027-01-01-q1",
+     "topic": "mult-facts",
+     "q": "Review: 42 ÷ 7 = ?",
+     "choices": [
+      "7",
+      "5",
+      "6",
+      "8"
+     ],
+     "answer": 2,
+     "explain": "Think: 7 × ? = 42. Since 7 × 6 = 42, the answer is 6."
+    },
+    {
+     "id": "2027-01-01-q2",
+     "topic": "time",
+     "q": "Review: A New Year's party starts at 2:30 p.m. and lasts 2 hours 15 minutes. When does it end?",
+     "choices": [
+      "4:45 p.m.",
+      "4:15 p.m.",
+      "5:15 p.m.",
+      "3:45 p.m."
+     ],
+     "answer": 0,
+     "explain": "Add the hours first: 2:30 + 2 hours = 4:30. Then add 15 minutes: 4:30 + 15 min = 4:45 p.m."
+    },
+    {
+     "id": "2027-01-01-q3",
+     "topic": "fractions",
+     "q": "There are 20 cupcakes. 1/4 of them have sprinkles. How many cupcakes have sprinkles?",
+     "choices": [
+      "4",
+      "10",
+      "8",
+      "5"
+     ],
+     "answer": 3,
+     "explain": "To find 1/4, split 20 into 4 equal groups: 20 ÷ 4 = 5. So 5 cupcakes have sprinkles."
+    },
+    {
+     "id": "2027-01-01-q4",
+     "topic": "place-value",
+     "q": "Which number is the biggest?",
+     "choices": [
+      "45 230",
+      "45 302",
+      "45 203",
+      "45 032"
+     ],
+     "answer": 1,
+     "explain": "All start with 45 thousand. Look at the hundreds: 45 302 has 3 hundreds, the most. So 45 302 is the biggest."
+    },
+    {
+     "id": "2027-01-01-q5",
+     "topic": "subtraction",
+     "q": "1 000 − 365 = ?",
+     "choices": [
+      "635",
+      "745",
+      "735",
+      "645"
+     ],
+     "answer": 0,
+     "explain": "Check by adding: 635 + 365 = 1 000. So 1 000 − 365 = 635."
+    },
+    {
+     "id": "2027-01-01-q6",
+     "topic": "measurement",
+     "q": "How many centimetres are in 1 metre?",
+     "choices": [
+      "10",
+      "1 000",
+      "60",
+      "100"
+     ],
+     "answer": 3,
+     "explain": "'Centi' means one hundredth, so 1 metre = 100 centimetres."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "A Fresh Start\n\nOn New Year's Day, Kai hung a brand-new calendar on his bedroom wall. Every page was blank and clean. He drew a small sled on Saturday because his family planned to go sledding. Then he circled his best friend's birthday in red. Kai smiled as he imagined all the adventures that would fill the empty squares.",
+   "questions": [
+    {
+     "id": "2027-01-01-q7",
+     "topic": "main-idea",
+     "q": "What is this story mostly about?",
+     "choices": [
+      "Kai losing his sled",
+      "Kai starting a new calendar for the year",
+      "Kai's birthday party",
+      "Kai cleaning his room"
+     ],
+     "answer": 1,
+     "explain": "Most sentences tell about Kai hanging and filling in his new calendar for the new year."
+    },
+    {
+     "id": "2027-01-01-q8",
+     "topic": "vocabulary",
+     "q": "In the story, Kai 'imagined' the adventures. 'Imagined' means…",
+     "choices": [
+      "pictured in his mind",
+      "wrote down",
+      "forgot about",
+      "said out loud"
+     ],
+     "answer": 0,
+     "explain": "To imagine something is to picture it in your mind. Kai was thinking about the fun things to come."
+    },
+    {
+     "id": "2027-01-01-q9",
+     "topic": "parts-of-speech",
+     "q": "In the sentence 'Kai hung a brand-new calendar,' which word is a verb (an action word)?",
+     "choices": [
+      "Kai",
+      "calendar",
+      "brand-new",
+      "hung"
+     ],
+     "answer": 3,
+     "explain": "A verb tells the action. 'Hung' tells what Kai did."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2027-01-01-q10",
+     "topic": "conjugaison",
+     "q": "Révision : « Tu ___ ton lit. » (ranger, au présent)",
+     "choices": [
+      "range",
+      "rangez",
+      "ranges",
+      "rangent"
+     ],
+     "answer": 2,
+     "explain": "Avec « tu », un verbe en -er finit par -es au présent : tu ranges."
+    },
+    {
+     "id": "2027-01-01-q11",
+     "topic": "accord-verbe",
+     "q": "« Les feux d'artifice ___ dans le ciel. » (briller, au présent)",
+     "choices": [
+      "brille",
+      "brillent",
+      "brilles",
+      "brillons"
+     ],
+     "answer": 1,
+     "explain": "Le sujet « les feux d'artifice » est au pluriel (ils), alors le verbe finit par -ent : brillent."
+    },
+    {
+     "id": "2027-01-01-q12",
+     "topic": "passe-compose",
+     "q": "« Ce matin, j'___ mangé des crêpes. » (avoir, passé composé)",
+     "choices": [
+      "ai",
+      "as",
+      "a",
+      "ont"
+     ],
+     "answer": 0,
+     "explain": "Avec « je », le verbe avoir devient « ai » : j'ai mangé."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Happy New Year! Write 3 or 4 sentences about your favourite memory from 2026 and why it was special.",
+  "tips": "Start with 'My favourite memory from 2026 is…'. Use 'because' to explain why. Remember capital letters and periods.",
+  "minWords": 22
+ }
+}

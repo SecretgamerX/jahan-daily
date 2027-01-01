@@ -1,0 +1,188 @@
+{
+ "date": "2027-01-02",
+ "title": "Saturday: bird feeders, rinks & sleds",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2027-01-02-q1",
+     "topic": "area",
+     "q": "Review: A rectangular skating rink is 9 m long and 5 m wide. What is its area?",
+     "choices": [
+      "28 m²",
+      "45 m²",
+      "14 m²",
+      "40 m²"
+     ],
+     "answer": 1,
+     "explain": "Area = length × width. 9 × 5 = 45, so the area is 45 square metres. (28 m is the perimeter — the distance around.)"
+    },
+    {
+     "id": "2027-01-02-q2",
+     "topic": "mult-facts",
+     "q": "Review: 54 ÷ 6 = ?",
+     "choices": [
+      "8",
+      "7",
+      "6",
+      "9"
+     ],
+     "answer": 3,
+     "explain": "Think: 6 × ? = 54. Since 6 × 9 = 54, the answer is 9."
+    },
+    {
+     "id": "2027-01-02-q3",
+     "topic": "division",
+     "q": "128 ÷ 4 = ?",
+     "choices": [
+      "32",
+      "42",
+      "31",
+      "24"
+     ],
+     "answer": 0,
+     "explain": "Split it up: 120 ÷ 4 = 30 and 8 ÷ 4 = 2. 30 + 2 = 32. Check: 32 × 4 = 128."
+    },
+    {
+     "id": "2027-01-02-q4",
+     "topic": "place-value",
+     "q": "Which number is 1 000 more than 58 946?",
+     "choices": [
+      "58 956",
+      "60 946",
+      "59 946",
+      "58 046"
+     ],
+     "answer": 2,
+     "explain": "Only the thousands digit grows by 1: 58 thousand becomes 59 thousand. So the answer is 59 946."
+    },
+    {
+     "id": "2027-01-02-q5",
+     "topic": "fractions",
+     "q": "A pizza is cut into 8 equal slices. The family eats 3 slices. What fraction of the pizza is left?",
+     "choices": [
+      "3/8",
+      "8/5",
+      "3/5",
+      "5/8"
+     ],
+     "answer": 3,
+     "explain": "8 − 3 = 5 slices are left, out of 8 equal slices. So 5/8 of the pizza is left."
+    },
+    {
+     "id": "2027-01-02-q6",
+     "topic": "money",
+     "q": "Jahan buys a sled for $18.50 and pays with a $20 bill. How much change does he get?",
+     "choices": [
+      "$2.50",
+      "$1.50",
+      "$1.05",
+      "$2.00"
+     ],
+     "answer": 1,
+     "explain": "Count up from $18.50: 50¢ makes $19, then $1 more makes $20. 50¢ + $1 = $1.50."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Bird Feeder\n\nOn a snowy Saturday morning, Ana and her grandmother filled a wooden bird feeder with seeds. They hung it on a low branch outside the kitchen window. At first, no birds came, and Ana felt impatient. Then a tiny chickadee landed, grabbed a seed and flew away. Soon, five more birds arrived, chirping loudly. Ana pressed her nose to the window and grinned.",
+   "questions": [
+    {
+     "id": "2027-01-02-q7",
+     "topic": "detail",
+     "q": "Where did Ana and her grandmother hang the feeder?",
+     "choices": [
+      "On the front door",
+      "On the roof of the house",
+      "On a low branch outside the kitchen window",
+      "Inside the garage"
+     ],
+     "answer": 2,
+     "explain": "The story says: 'They hung it on a low branch outside the kitchen window.'"
+    },
+    {
+     "id": "2027-01-02-q8",
+     "topic": "vocabulary",
+     "q": "At first, Ana felt 'impatient.' This means she…",
+     "choices": [
+      "did not want to wait",
+      "was very sleepy",
+      "felt scared",
+      "was hungry"
+     ],
+     "answer": 0,
+     "explain": "Being impatient means you don't like waiting. Ana wanted the birds to come right away!"
+    },
+    {
+     "id": "2027-01-02-q9",
+     "topic": "inference",
+     "q": "How did Ana feel at the end of the story?",
+     "choices": [
+      "Angry",
+      "Bored",
+      "Sad",
+      "Happy and excited"
+     ],
+     "answer": 3,
+     "explain": "She pressed her nose to the window and grinned. A big smile shows she was happy and excited to see the birds."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2027-01-02-q10",
+     "topic": "conjugaison",
+     "q": "Révision : « Nous ___ dans la neige. » (marcher, au présent)",
+     "choices": [
+      "marchez",
+      "marchons",
+      "marchent",
+      "marche"
+     ],
+     "answer": 1,
+     "explain": "Avec « nous », le verbe finit par -ons au présent : nous marchons."
+    },
+    {
+     "id": "2027-01-02-q11",
+     "topic": "accord-gn",
+     "q": "Choisis le bon mot : « une ___ tuque » (petit)",
+     "choices": [
+      "petit",
+      "petits",
+      "petites",
+      "petite"
+     ],
+     "answer": 3,
+     "explain": "« Tuque » est féminin et singulier (une). L'adjectif prend un -e : une petite tuque."
+    },
+    {
+     "id": "2027-01-02-q12",
+     "topic": "homophones",
+     "q": "« Grand-maman ___ un nouveau manteau. »",
+     "choices": [
+      "a",
+      "à",
+      "as",
+      "ont"
+     ],
+     "answer": 0,
+     "explain": "On peut dire « Grand-maman avait un nouveau manteau », alors on écrit « a » sans accent (le verbe avoir)."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "fr",
+  "prompt": "Imagine que tu es un oiseau qui reste au Québec pendant l'hiver. Écris 3 ou 4 phrases pour raconter ta journée. Où vas-tu ? Que manges-tu ?",
+  "tips": "Commence par « Je suis un oiseau et… ». Utilise « parce que » pour expliquer. N'oublie pas la majuscule et le point.",
+  "minWords": 22
+ }
+}

@@ -10,15 +10,15 @@
     {
      "id": "2027-01-03-q1",
      "topic": "decimals",
-     "q": "Review: Which number means 7 tenths?",
+     "q": "Review: Which decimal is the same as 9/10?",
      "choices": [
-      "7.0",
-      "70",
-      "0.7",
-      "0.07"
+      "9.10",
+      "0.09",
+      "0.9",
+      "90"
      ],
      "answer": 2,
-     "explain": "Tenths are the first place after the decimal point. 7 tenths is written 0.7. (0.07 is 7 hundredths.)"
+     "explain": "9/10 means 9 tenths. Tenths go in the first place after the decimal point, so 9/10 = 0.9. (0.09 is 9 hundredths.)"
     },
     {
      "id": "2027-01-03-q2",
@@ -75,15 +75,15 @@
     {
      "id": "2027-01-03-q6",
      "topic": "patterns",
-     "q": "What comes next? 5, 12, 19, 26, ___",
+     "q": "What comes next? 8, 14, 20, 26, ___",
      "choices": [
-      "33",
       "32",
+      "31",
       "34",
-      "36"
+      "30"
      ],
      "answer": 0,
-     "explain": "Each number goes up by 7. 26 + 7 = 33."
+     "explain": "Each number goes up by 6. 26 + 6 = 32."
     }
    ]
   },

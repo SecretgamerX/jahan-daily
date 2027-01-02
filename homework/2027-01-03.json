@@ -1,0 +1,188 @@
+{
+ "date": "2027-01-03",
+ "title": "Sunday: snowmen, mittens & hockey games",
+ "minutes": 15,
+ "sections": [
+  {
+   "subject": "Math",
+   "emoji": "➗",
+   "questions": [
+    {
+     "id": "2027-01-03-q1",
+     "topic": "decimals",
+     "q": "Review: Which number means 7 tenths?",
+     "choices": [
+      "7.0",
+      "70",
+      "0.7",
+      "0.07"
+     ],
+     "answer": 2,
+     "explain": "Tenths are the first place after the decimal point. 7 tenths is written 0.7. (0.07 is 7 hundredths.)"
+    },
+    {
+     "id": "2027-01-03-q2",
+     "topic": "time",
+     "q": "Review: A hockey game starts at 2:50 p.m. and lasts 1 hour 20 minutes. When does it end?",
+     "choices": [
+      "4:10 p.m.",
+      "3:70 p.m.",
+      "4:20 p.m.",
+      "3:10 p.m."
+     ],
+     "answer": 0,
+     "explain": "Add 1 hour: 3:50 p.m. Then add 20 minutes: 10 minutes gets you to 4:00, and 10 more makes 4:10 p.m."
+    },
+    {
+     "id": "2027-01-03-q3",
+     "topic": "multiplication",
+     "q": "A box holds 24 mittens. How many mittens are in 3 boxes?",
+     "choices": [
+      "62",
+      "27",
+      "48",
+      "72"
+     ],
+     "answer": 3,
+     "explain": "24 × 3: 20 × 3 = 60 and 4 × 3 = 12. 60 + 12 = 72."
+    },
+    {
+     "id": "2027-01-03-q4",
+     "topic": "rounding",
+     "q": "Round 46 382 to the nearest thousand.",
+     "choices": [
+      "47 000",
+      "46 000",
+      "46 400",
+      "40 000"
+     ],
+     "answer": 1,
+     "explain": "Look at the hundreds digit: 3. Since 3 is less than 5, we round down. 46 382 becomes 46 000."
+    },
+    {
+     "id": "2027-01-03-q5",
+     "topic": "perimeter",
+     "q": "A square picture frame has sides that are 7 cm long. What is its perimeter?",
+     "choices": [
+      "14 cm",
+      "49 cm",
+      "28 cm",
+      "21 cm"
+     ],
+     "answer": 2,
+     "explain": "A square has 4 equal sides. 7 + 7 + 7 + 7 = 28, or 4 × 7 = 28 cm. (49 would be the area.)"
+    },
+    {
+     "id": "2027-01-03-q6",
+     "topic": "patterns",
+     "q": "What comes next? 5, 12, 19, 26, ___",
+     "choices": [
+      "33",
+      "32",
+      "34",
+      "36"
+     ],
+     "answer": 0,
+     "explain": "Each number goes up by 7. 26 + 7 = 33."
+    }
+   ]
+  },
+  {
+   "subject": "English reading",
+   "emoji": "📖",
+   "passage": "The Snowman Contest\n\nEvery winter, Leo's street holds a snowman contest. This year, Leo and his little sister Maya worked together all morning. Leo rolled the huge bottom ball, and Maya found two pinecones for eyes. Their snowman leaned a little to one side, but it had the biggest smile on the street. When the judges gave them a ribbon for \"Friendliest Snowman,\" Maya cheered so loudly that a dog started barking.",
+   "questions": [
+    {
+     "id": "2027-01-03-q7",
+     "topic": "main-idea",
+     "q": "What is the story mostly about?",
+     "choices": [
+      "A dog that barks at snowmen",
+      "Leo and Maya building a snowman together for a contest",
+      "How to make pinecone crafts",
+      "A snowstorm that closes school"
+     ],
+     "answer": 1,
+     "explain": "Most of the sentences tell how Leo and Maya built their snowman and won a ribbon in the contest."
+    },
+    {
+     "id": "2027-01-03-q8",
+     "topic": "detail",
+     "q": "What did Maya use for the snowman's eyes?",
+     "choices": [
+      "Buttons",
+      "Rocks",
+      "Carrots",
+      "Pinecones"
+     ],
+     "answer": 3,
+     "explain": "The story says: 'Maya found two pinecones for eyes.'"
+    },
+    {
+     "id": "2027-01-03-q9",
+     "topic": "inference",
+     "q": "Why did Maya cheer so loudly?",
+     "choices": [
+      "She was happy they won a ribbon",
+      "She was scared of the dog",
+      "She was cold",
+      "She wanted to go inside"
+     ],
+     "answer": 0,
+     "explain": "She cheered right when the judges gave them a ribbon. That shows she was proud and happy."
+    }
+   ]
+  },
+  {
+   "subject": "Français",
+   "emoji": "🇫🇷",
+   "questions": [
+    {
+     "id": "2027-01-03-q10",
+     "topic": "homophones",
+     "q": "« Les enfants ___ dehors dans la neige. »",
+     "choices": [
+      "son",
+      "sons",
+      "sont",
+      "ont"
+     ],
+     "answer": 2,
+     "explain": "On peut dire « Les enfants étaient dehors », alors on écrit « sont » (le verbe être)."
+    },
+    {
+     "id": "2027-01-03-q11",
+     "topic": "passe-compose",
+     "q": "« Hier, nous ___ un bonhomme de neige. » (faire, au passé composé)",
+     "choices": [
+      "faisons",
+      "avons fait",
+      "fait",
+      "allons faire"
+     ],
+     "answer": 1,
+     "explain": "Le passé composé = avoir au présent + participe passé : nous avons fait."
+    },
+    {
+     "id": "2027-01-03-q12",
+     "topic": "classes-de-mots",
+     "q": "Dans la phrase « Le chat noir dort. », quel mot est un adjectif ?",
+     "choices": [
+      "Le",
+      "chat",
+      "dort",
+      "noir"
+     ],
+     "answer": 3,
+     "explain": "« Noir » décrit le chat. Un mot qui décrit un nom est un adjectif."
+    }
+   ]
+  }
+ ],
+ "writing": {
+  "lang": "en",
+  "prompt": "Imagine you could build the best snowman (or snow animal) ever. Write 3 or 4 sentences about it. What does it look like? What would you name it?",
+  "tips": "Start with 'My snowman is…'. Use describing words like tall, round or silly. Remember capital letters and periods.",
+  "minWords": 22
+ }
+}
